@@ -13,7 +13,7 @@ const bloom = (clip, place) => (
     aria-hidden="true"
   />
 );
-/* A cluster in each corner of every screen; the bottom two are turned over */
+/* A cluster in each corner of the screen; the bottom two are turned over */
 const corners = () => (
   <>
     {bloom("01", "ph-flower-tl")}
@@ -111,7 +111,6 @@ function ProjectsHScroll({ label, title, script, items = [] }) {
       <div className="ph-sticky">
         <div ref={track} className="ph-track">
           <div className="ph-intro">
-            {flowers && corners()}
             <p className="ph-label">{label}</p>
             <h2 className="ph-title">
               {title}
@@ -121,8 +120,7 @@ function ProjectsHScroll({ label, title, script, items = [] }) {
           </div>
           {items.map((it, i) => (
             <article className="ph-panel" key={i}>
-              {flowers && corners()}
-              <a href={it.href} className="ph-media">
+                <a href={it.href} className="ph-media">
                 <img
                   src={it.imageSrc}
                   alt={it.imageAlt || it.name}
@@ -153,6 +151,8 @@ function ProjectsHScroll({ label, title, script, items = [] }) {
             </article>
           ))}
         </div>
+        {/* the four clusters stay put; only the slides move behind them */}
+        {flowers && corners()}
         <div className="ph-progress">
           <div ref={bar} className="ph-bar" />
         </div>

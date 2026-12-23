@@ -260,4 +260,9 @@ h1, h2, h3, h4, [class*="font-heading"], .about-stats-num, .rs-card-title, .rs-f
 }
 html[data-bloom] .ab-nav { mix-blend-mode: normal; color: #41090c; }
 html[data-bloom] .ab-nav-actions a, html[data-bloom] .ab-nav-actions button { background: #fff; border-color: transparent; box-shadow: 0 6px 18px rgba(65,9,12,.22); }
-html[data-bloom] .ab-logo-link { display: flex; align-items: center; justify-content: center; border-radius: 999px; background: rgba(255,250,244,.94); box-shadow: 0 6px 18px rgba(65,9,12,.22); }
+/* the L glides from the corner to the top centre while the flowers are on screen */
+@media (min-width: 900px) {
+  .ab-logo-link { display: flex; align-items: center; justify-content: center; transition: left 1.1s cubic-bezier(.65,0,.25,1); }
+  html[data-bloom] .ab-logo-link { left: calc(50% - 2.25rem); }
+}
+@media (prefers-reduced-motion: reduce) { .ab-logo-link { transition: none; } }
