@@ -1458,12 +1458,13 @@ html[data-nav-tone="footer"] .ab-nav {
   position: absolute;
   left: 50%;
   top: 50%;
-  width: 3.4rem;
-  height: 3.4rem;
+  width: auto;
+  height: 3.9rem;
   translate: -50% -50%;
+  filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.45));
 }
 @media (max-width: 640px) {
-  .ab-logo-mark { width: 2.9rem; height: 2.9rem; }
+  .ab-logo-mark { width: auto; height: 3.2rem; }
 }
 
 /* footer intro: big logo above the tagline; Enquire button sits level with the bottom of the Contact column */

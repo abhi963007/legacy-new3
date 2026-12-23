@@ -33,6 +33,13 @@ const Navbar = ({
   useMenuDialog(open, panelRef, () => setOpen(false));
   return (
     <>
+      <a
+        href="/"
+        aria-label={brand}
+        className="ab-logo-link pointer-events-auto fixed z-50 left-[var(--gutter)] top-[clamp(1rem,3vh,1.75rem)] block size-[4.5rem]"
+      >
+        <LogoMark className="ab-logo-mark" delay={(delay || 0) + 0.2} />
+      </a>
       <motion.nav
         aria-label="Main"
         initial={
@@ -51,13 +58,6 @@ const Navbar = ({
         }}
         className="ab-nav pointer-events-none fixed inset-0 z-50 text-white mix-blend-difference"
       >
-        <a
-          href="/"
-          aria-label={brand}
-          className="ab-logo-link pointer-events-auto absolute left-[var(--gutter)] top-[clamp(1rem,3vh,1.75rem)] block size-[4.5rem]"
-        >
-          <LogoMark className="ab-logo-mark" delay={(delay || 0) + 0.2} />
-        </a>
         <div
           data-top={pillNav && atTop && navItems.length > 0 ? "true" : undefined}
           className="ab-nav-actions pointer-events-auto absolute right-[var(--gutter)] top-[clamp(1rem,3vh,1.75rem)] flex h-[4.5rem] items-center gap-[0.75rem]"

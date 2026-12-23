@@ -14,8 +14,8 @@ export default function LogoMark({ className, delay = 0, tone = "white" }) {
       src={tone === "gold" ? "/brand/logo-mark-gold.png" : "/brand/logo-mark-white.png"}
       alt=""
       aria-hidden="true"
-      width={505}
-      height={537}
+      width={229}
+      height={275}
       className={className}
       style={{ objectFit: "contain" }}
       initial={reduce ? false : { opacity: 0, y: 14, scale: 0.9 }}

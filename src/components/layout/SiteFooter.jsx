@@ -1,4 +1,3 @@
-import { useEffect, useRef } from "react";
 import LogoMark from "./LogoMark";
 const EXPLORE = [
   [`Home`, `/`],
@@ -62,41 +61,15 @@ const list = (rows) => (
   </ul>
 );
 
-/* Site footer: four aligned columns across the full width, a full-width
-   ABINANDANA wordmark, and a slim legal bar. */
+/* Site footer: four aligned columns, then the wave sign-off panel. */
 function SiteFooter() {
-  const word = useRef(null);
-  /* scale the wordmark so it spans exactly the footer width, whatever font loads */
-  useEffect(() => {
-    const el = word.current;
-    if (!el) {
-      return;
-    }
-    const fit = () => {
-      const box = el.parentElement.clientWidth;
-      el.style.fontSize = `100px`;
-      const w = el.scrollWidth || 1;
-      el.style.fontSize = `${Math.max(32, (100 * box) / w)}px`;
-    };
-    fit();
-    window.addEventListener(`resize`, fit);
-    const id = setInterval(fit, 1000);
-    setTimeout(() => clearInterval(id), 8000);
-    if (document.fonts && document.fonts.ready) {
-      document.fonts.ready.then(fit);
-    }
-    return () => {
-      window.removeEventListener(`resize`, fit);
-      clearInterval(id);
-    };
-  }, []);
   return (
     <footer className="sf" aria-label="The Legacey by Ananda Homes">
       <div className="sf-in">
         <div className="sf-grid">
           <div className="sf-intro">
             <div className="sf-intro-top">
-              <LogoMark className="sf-logo" tone="gold" />
+              <img src="/brand/logo-full-white.png" alt="The Legacey by Ananda Homes" width={447} height={455} className="sf-logo" />
               <p className="sf-lead">
                 Luxury 2, 2.5 &amp; 3 BHK residences in Manikonda, Hyderabad.
                 TS RERA No: P02400008615.
@@ -141,14 +114,17 @@ function SiteFooter() {
             </div>
           </div>
         </div>
-        <div className="sf-mark" aria-hidden="true">
-          <span ref={word} className="sf-word">
-            Legacey
-          </span>
-          <span className="sf-tag">by Ananda Homes</span>
-        </div>
-        <div className="sf-bar">
-          <p>© 2026 The Legacey by Ananda Homes · TS RERA P02400008615</p>
+      </div>
+      {/* sign-off panel: wave artwork with the lock-up drawn over it (artwork is 1910 x 634) */}
+      <div className="lgf">
+        <svg className="lgf-lock" viewBox="0 0 1910 634" role="img" aria-label="The Legacey by Ananda Homes">
+          <path className="lgf-rule" d="M666 133H821M1088 133H1243" />
+          <text className="lgf-the" x="887" y="147" textLength="131" lengthAdjust="spacing">THE</text>
+          <text className="lgf-word" x="501" y="317" textLength="909" lengthAdjust="spacingAndGlyphs">LEGACEY</text>
+          <text className="lgf-by" x="785" y="384" textLength="343" lengthAdjust="spacing">by Ananda Homes</text>
+        </svg>
+        <div className="lgf-bar">
+          <p>© 2026 The Legacey by Ananda Homes – TS RERA P02400008615</p>
           <a
             href="#"
             onClick={(e) => {

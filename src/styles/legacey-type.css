@@ -106,3 +106,39 @@ h1, h2, h3, h4, [class*="font-heading"], .about-stats-num, .rs-card-title, .rs-f
 .hero-splash [class*="font-heading"], .hero-splash [class*="font-heading"] * { text-transform: uppercase !important; letter-spacing: 0.02em; }
 /* Hero title letters rise from below a tight mask; extra room here would let them peek early. */
 #hero .overflow-hidden { overflow: hidden !important; clip-path: none !important; }
+
+/* ===== Footer sign-off: golden wave panel (matches client reference) ===== */
+.sf { background: #41090c !important; padding-bottom: 0 !important; }
+.lgf { position: relative; width: 100%; aspect-ratio: 1910 / 634; container-type: inline-size; overflow: hidden; }
+.lgf::before { content: ""; position: absolute; inset: 0; background: url("/images/lg-footer-waves.webp") center / 100% 100% no-repeat; -webkit-mask-image: linear-gradient(180deg, transparent 0, #000 16%); mask-image: linear-gradient(180deg, transparent 0, #000 16%); }
+.lgf-lock { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.lgf-rule { stroke: #c89a62; stroke-width: 1.6; fill: none; }
+.lgf-the { font-family: var(--font-body); font-weight: 600; font-size: 43px; fill: #f7dfc0; }
+.lgf-word { font-family: var(--font-heading); font-weight: 500; font-size: 211px; fill: #fde3c4; }
+.lgf-by { font-family: var(--font-body); font-weight: 500; font-size: 27px; fill: #f9e6d0; }
+.lgf-bar { position: absolute; left: 3.9%; right: 3.9%; top: 85%; display: flex; justify-content: space-between; align-items: center; gap: 1rem; font-family: var(--font-body); font-weight: 600; letter-spacing: .07em; color: #f6e6d4; font-size: max(11px, .985cqw); }
+.lgf-bar p { margin: 0; }
+.lgf-bar a { color: inherit; text-decoration: none; white-space: nowrap; }
+.lgf-bar a:hover { color: #e8c56d; }
+@media (max-width: 900px) {
+  .lgf { aspect-ratio: 1 / .62; }
+  .lgf-lock { inset: auto; width: 150%; height: auto; left: -25%; top: 39%; transform: translateY(-39.5%); }
+  .lgf-bar { top: 83%; font-size: 11px; }
+}
+@media (max-width: 640px) {
+  .lgf { aspect-ratio: 1 / .86; }
+  .lgf-lock { width: 186%; left: -43%; }
+  .lgf-bar { flex-direction: column; justify-content: flex-start; text-align: center; gap: .55rem; top: 82%; letter-spacing: .04em; font-size: 10.5px; }
+}
+/* phone: waves sit lower so they never run behind the lettering */
+@media (max-width: 640px) {
+  .lgf { aspect-ratio: 1 / .92; }
+  .lgf::before { inset: 28% 0 0 0; -webkit-mask-image: linear-gradient(180deg, transparent 0, #000 22%); mask-image: linear-gradient(180deg, transparent 0, #000 22%); }
+  .lgf-lock { width: 170%; left: -35%; top: 36%; }
+  .lgf-bar { top: 87.5%; font-size: 10px; }
+}
+
+/* footer + menu logo and lead text, as in the newer design */
+.sf-logo { width: clamp(7rem, 6rem + 3vw, 9.5rem) !important; margin-left: 0 !important; height: auto; }
+.mp-brand-logo { height: clamp(4.5rem, 10vh, 6.5rem) !important; }
+.sf-lead { font-family: "Manrope Variable", Manrope, var(--font-label), sans-serif !important; font-weight: 400; font-size: clamp(1rem, .9rem + .35vw, 1.2rem) !important; line-height: 1.6 !important; letter-spacing: .01em; font-variant-numeric: lining-nums; }
