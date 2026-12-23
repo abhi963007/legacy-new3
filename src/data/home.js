@@ -196,10 +196,11 @@ export const AMENITIES = {
 };
 
 export const PROMISE_GALLERY = {
-  word: `Legacey`,
+  word: `The Clubhouse`,
+  subtitle: `A space for wellness, leisure and community`,
   quote: `A home built to be handed down — Legacey for generations.`,
   credit: `TS RERA No: P02400008615`,
-  imageSrc: `/images/lg-architecture-1600.webp`,
+  imageSrc: `/images/lg-clubhouse-gallery.webp`,
   imageAlt: `The Legacey signature clubhouse and G+22 towers`,
   items: [
     {
