@@ -124,7 +124,7 @@ const CtaPosterPhoto = ({
               ease: EASE,
               delay: 0.65,
             }}
-            className="mt-10 flex flex-col items-center gap-6 lg:flex-row lg:gap-10"
+            className="cta-actions mt-10 flex flex-col items-center gap-6 lg:flex-row lg:gap-10"
           >
             {primaryButton && (
               <a

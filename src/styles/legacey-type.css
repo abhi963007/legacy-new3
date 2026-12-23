@@ -237,3 +237,10 @@ h1, h2, h3, h4, [class*="font-heading"], .about-stats-num, .rs-card-title, .rs-f
   .cta-wide-content h2 * { justify-content: flex-start !important; text-align: left !important; }
   .cta-wide-content > p { margin-top: 2.2rem !important; letter-spacing: .3em; }
 }
+/* Visit CTA: larger round button, centred under the copy */
+@media (min-width: 900px) and (orientation: landscape) {
+  .cta-wide-content { display: grid !important; justify-content: start; justify-items: start; }
+  .cta-wide-content .cta-actions { justify-self: center; }
+  .cta-wide-content .cta-actions > a:first-child { width: clamp(8.5rem, 21svh, 12rem); height: clamp(8.5rem, 21svh, 12rem); }
+  .cta-wide-content .cta-actions > a:first-child p { font-size: clamp(.85rem, 1.9svh, 1.05rem); }
+}
