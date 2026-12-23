@@ -231,7 +231,7 @@ const HeroArchPosterInner = ({
                 {script && (
                   <motion.p
                     initial={{
-                      clipPath: `inset(-30% 100% -30% -40%)`,
+                      clipPath: `inset(-30% 140% -30% -40%)`,
                     }}
                     animate={{
                       clipPath: `inset(-30% -40% -30% -40%)`,
@@ -467,7 +467,7 @@ const HeroArchPosterInner = ({
                       reduceMotion
                         ? false
                         : {
-                            clipPath: `inset(-30% 100% -30% -40%)`,
+                            clipPath: `inset(-30% 140% -30% -40%)`,
                             opacity: 0,
                           }
                     }
