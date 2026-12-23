@@ -94,16 +94,21 @@ export const SERVICES = {
 };
 
 export const LOCATION = {
-  label: `Location`,
-  title: `Everything Within Reach`,
-  text: `Quick access to Hyderabad's business districts, schools and healthcare.`,
   mapUrl: `https://www.google.com/maps/search/?api=1&query=17.3943112,78.3784479`,
-  items: [
-    { title: `Outer Ring Road`, description: `Direct access across the city` },
-    { title: `Gachibowli & HITEC City`, description: `IT and business hubs via ORR` },
-    { title: `DPS & Oakridge`, description: `Leading schools nearby` },
-    { title: `AIG Hospitals & Inorbit Mall`, description: `Healthcare and shopping` },
-  ],
+  reach: {
+    label: `Location`,
+    title: `Everything Within *Reach*`,
+    text: `More than a home. A connected life in Manikonda.`,
+    imageSrc: `/images/lg-reach-arch.webp`,
+    images: [`/images/lg-reach-it.webp`, `/images/lg-reach-school.webp`, `/images/lg-reach-health.webp`, `/images/lg-reach-mall.webp`, `/images/lg-reach-home.webp`],
+    items: [
+      { icon: `car`, title: `Easy Access to IT Hubs` },
+      { icon: `cap`, title: `Top Schools & Universities` },
+      { icon: `plus`, title: `Trusted Healthcare Destinations` },
+      { icon: `bag`, title: `Close to Malls & Retail Hubs` },
+    ],
+    cta: `Explore location`,
+  },
 };
 
 /** Amenities, shown as the horizontal-scroll cards ("Ongoing projects" slot in the Abinandana template). */
