@@ -37,12 +37,12 @@ function ProjectsHScroll({ label, title, script, items = [] }) {
     return () => mq.removeEventListener("change", on);
   }, []);
   useEffect(() => {
-    if (!flowers || !track.current) return;
+    if (!flowers || !sec.current) return;
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     const io = new IntersectionObserver((es) =>
       es.forEach((e) => (e.isIntersecting ? e.target.play().catch(() => {}) : e.target.pause())),
     );
-    track.current.querySelectorAll("video").forEach((v) => io.observe(v));
+    sec.current.querySelectorAll("video").forEach((v) => io.observe(v));
     return () => io.disconnect();
   }, [flowers, items.length]);
   useEffect(() => {
