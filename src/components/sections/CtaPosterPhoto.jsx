@@ -1,4 +1,4 @@
-import { useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import {
   motion,
   useScroll,
@@ -9,6 +9,7 @@ import { MotionMedia } from "../kit/Media";
 import { useEagerImagesNear } from "../../lib/kitMotion";
 import { EraTitle } from "../kit/EraTitle";
 const EASE = [0.25, 1, 0.5, 1];
+const WIDE = "(min-width: 900px) and (orientation: landscape)";
 const CtaPosterPhoto = ({
   title = `Sea views from the roof`,
   script = `always`,
@@ -23,10 +24,19 @@ const CtaPosterPhoto = ({
   ariaLabel,
   contentOffset,
   poster,
+  wideImageSrc,
 }) => {
   const sectionRef = useRef(null);
   useEagerImagesNear(sectionRef, `200%`);
   const reduceMotion = useReducedMotion();
+  const [wide, setWide] = useState(() => typeof window !== "undefined" && window.matchMedia(WIDE).matches);
+  useEffect(() => {
+    const mq = window.matchMedia(WIDE);
+    const on = () => setWide(mq.matches);
+    mq.addEventListener("change", on);
+    return () => mq.removeEventListener("change", on);
+  }, []);
+  const useWide = wide && Boolean(wideImageSrc);
   const { scrollYProgress } = useScroll({
     target: sectionRef,
     offset: [`start end`, `end end`],
@@ -40,8 +50,8 @@ const CtaPosterPhoto = ({
     >
       <div className="sticky top-0 flex h-svh items-center justify-center overflow-hidden">
         <MotionMedia
-          src={imageSrc}
-          poster={poster}
+          src={useWide ? wideImageSrc : imageSrc}
+          poster={useWide ? wideImageSrc : poster}
           alt={imageAlt}
           loading="lazy"
           decoding="async"
@@ -52,16 +62,17 @@ const CtaPosterPhoto = ({
                   scale: imageScale,
                 }
           }
-          className="absolute inset-0 size-full object-cover object-center"
+          className={`absolute inset-0 size-full object-cover object-center ${useWide ? "cta-wide-img" : ""}`}
         />
-        <div aria-hidden="true" className="absolute inset-0 bg-black/35" />
+        <div aria-hidden="true" className={`absolute inset-0 ${useWide ? "cta-wide-shade" : "bg-black/35"}`} />
         <div
-          className="relative mx-auto flex w-[var(--container)] flex-col items-center text-center"
-          style={contentOffset ? { transform: `translateY(${contentOffset})` } : undefined}
+          className={`relative mx-auto flex w-[var(--container)] flex-col items-center text-center ${useWide ? "cta-wide-content" : ""}`}
+          style={contentOffset && !useWide ? { transform: `translateY(${contentOffset})` } : undefined}
         >
           <EraTitle
             text={title}
             script={script}
+            align={useWide ? "left" : "center"}
             className="max-w-[4.3em] text-[length:var(--text-display)] leading-[0.86] text-white"
             scriptClassName="text-[length:calc(var(--text-display)*0.42)] text-white"
           />

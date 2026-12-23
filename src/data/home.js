@@ -232,6 +232,7 @@ export const CTA = {
   contentOffset: `max(0px, min(5.5rem, calc(100svh - 820px)))`,
   description: `Walk the site and explore the homes in person`,
   imageSrc: `/images/lg-cta-1600.webp`,
+  wideImageSrc: `/images/lg-cta-wide.webp`,
   poster: `/images/lg-cta-1600.webp`,
   imageAlt: `The Legacey G+22 towers, shaded pergola walkways and landscaped courtyard`,
   primaryButton: {

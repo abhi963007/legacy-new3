@@ -227,3 +227,13 @@ h1, h2, h3, h4, [class*="font-heading"], .about-stats-num, .rs-card-title, .rs-f
   .gw-sub { font-size: clamp(.8rem, 1.7vw, 1.1rem); max-width: 28rem; }
   #gallery .gw-word-wrap { padding-top: clamp(6.5rem, 11svh, 9rem) !important; padding-left: clamp(2rem, 7vw, 5rem) !important; }
 }
+
+/* Visit CTA on wide screens: copy sits in the open sky, towers stay clear on the right */
+@media (min-width: 900px) and (orientation: landscape) {
+  .cta-wide-img { object-position: 50% 60% !important; transform-origin: 100% 100%; }
+  .cta-wide-shade { background: linear-gradient(90deg, rgba(14,18,34,.55) 0%, rgba(14,18,34,.3) 38%, transparent 62%); }
+  .cta-wide-content { width: 100% !important; align-items: flex-start !important; text-align: left !important; padding-left: clamp(4rem, 9vw, 11rem); }
+  .cta-wide-content h2 { font-size: min(7.6vw, 15svh) !important; text-align: left !important; line-height: .95 !important; margin-inline: 0 !important; }
+  .cta-wide-content h2 * { justify-content: flex-start !important; text-align: left !important; }
+  .cta-wide-content > p { margin-top: 2.2rem !important; letter-spacing: .3em; }
+}
