@@ -244,3 +244,20 @@ h1, h2, h3, h4, [class*="font-heading"], .about-stats-num, .rs-card-title, .rs-f
   .cta-wide-content .cta-actions > a:first-child { width: var(--d); height: var(--d); }
   .cta-wide-content .cta-actions > a:first-child p { font-size: clamp(.85rem, 1.9svh, 1.05rem); }
 }
+/* Amenities: each slide fills the screen, bougainvillea in its four corners */
+.ph-flower { display: none; }
+@media (min-width: 900px) {
+  .ph-track { padding: 0; gap: 0; }
+  .ph-intro, .ph-panel { position: relative; align-self: stretch; width: 100vw; overflow: hidden; }
+  .ph-intro { align-items: center; text-align: center; }
+  .ph-panel { align-content: center; justify-content: center; grid-template-columns: minmax(0, 36vw) minmax(0, 27vw); }
+  .ph-flower { display: block; position: absolute; width: min(48svh, 27vw); aspect-ratio: 1; max-width: none; pointer-events: none; z-index: 2; }
+  .ph-badge { z-index: 3; }
+  .ph-flower-tl { top: 0; left: 0; }
+  .ph-flower-tr { top: 0; right: 0; }
+  .ph-flower-bl { bottom: 0; left: 0; transform: rotate(180deg); }
+  .ph-flower-br { bottom: 0; right: 0; transform: rotate(180deg); }
+}
+html[data-bloom] .ab-nav { mix-blend-mode: normal; color: #41090c; }
+html[data-bloom] .ab-nav-actions a, html[data-bloom] .ab-nav-actions button { background: #fff; border-color: transparent; box-shadow: 0 6px 18px rgba(65,9,12,.22); }
+html[data-bloom] .ab-logo-link { display: flex; align-items: center; justify-content: center; border-radius: 999px; background: rgba(255,250,244,.94); box-shadow: 0 6px 18px rgba(65,9,12,.22); }
