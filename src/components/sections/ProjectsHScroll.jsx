@@ -120,14 +120,14 @@ function ProjectsHScroll({ label, title, script, items = [] }) {
           </div>
           {items.map((it, i) => (
             <article className="ph-panel" key={i}>
-                <a href={it.href} className="ph-media">
+                <div className="ph-media">
                 <img
                   src={it.imageSrc}
                   alt={it.imageAlt || it.name}
                   loading="lazy"
                 />
                 <span className="ph-badge">{it.badge}</span>
-              </a>
+              </div>
               <div className="ph-info">
                 <p className="ph-count">
                   <span>{String(i + 1).padStart(2, `0`)}</span>
@@ -144,9 +144,11 @@ function ProjectsHScroll({ label, title, script, items = [] }) {
                     </div>
                   ))}
                 </dl>
-                <a href={it.href} className="ph-cta">
-                  Explore →
-                </a>
+                {it.cta && (
+                  <a href={it.cta.href} className="ph-cta">
+                    {it.cta.text} →
+                  </a>
+                )}
               </div>
             </article>
           ))}

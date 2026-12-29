@@ -87,7 +87,7 @@ const Navbar = ({
             </button>
           )}
         </div>
-        <div className="absolute left-[calc(var(--gutter)+2.25rem)] top-1/2 hidden -translate-x-1/2 -translate-y-1/2 flex-col items-center gap-[0.75rem] lg:flex">
+        <div className="ab-progress absolute left-[calc(var(--gutter)+2.25rem)] top-1/2 hidden -translate-x-1/2 -translate-y-1/2 flex-col items-center gap-[0.75rem] lg:flex">
           <div className="relative h-[8rem] w-px bg-current/25">
             <motion.div
               style={{

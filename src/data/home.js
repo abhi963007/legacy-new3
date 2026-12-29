@@ -129,7 +129,7 @@ export const AMENITIES = {
         { label: `Lobbies`, value: `Double-height` },
         { label: `Tracks`, value: `Jogging` },
       ],
-      cta: { text: `Enquire now`, href: `#footer` },
+      cta: { text: `Enquire now`, href: `/contact-us` },
     },
     {
       name: `Club Houses`,
@@ -144,7 +144,7 @@ export const AMENITIES = {
         { label: `Halls`, value: `Banquet` },
         { label: `Also`, value: `Library, BBQ` },
       ],
-      cta: { text: `Enquire now`, href: `#footer` },
+      cta: { text: `Enquire now`, href: `/contact-us` },
     },
     {
       name: `Sports & Pool`,
@@ -159,7 +159,7 @@ export const AMENITIES = {
         { label: `Courts`, value: `Badminton` },
         { label: `Nets`, value: `Cricket` },
       ],
-      cta: { text: `Enquire now`, href: `#footer` },
+      cta: { text: `Enquire now`, href: `/contact-us` },
     },
     {
       name: `Fitness & Spa`,
@@ -174,7 +174,7 @@ export const AMENITIES = {
         { label: `Yoga`, value: `Pavilion` },
         { label: `Spa`, value: `Lounges` },
       ],
-      cta: { text: `Enquire now`, href: `#footer` },
+      cta: { text: `Enquire now`, href: `/contact-us` },
     },
     {
       name: `High-Rise Views`,
@@ -189,7 +189,7 @@ export const AMENITIES = {
         { label: `Views`, value: `Open` },
         { label: `Balconies`, value: `Private` },
       ],
-      cta: { text: `Enquire now`, href: `#footer` },
+      cta: { text: `Enquire now`, href: `/contact-us` },
     },
   ],
 };

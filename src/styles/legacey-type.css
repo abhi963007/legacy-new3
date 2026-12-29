@@ -309,3 +309,17 @@ html[data-bloom] .ab-nav-actions a, html[data-bloom] .ab-nav-actions button { ba
 /* About: the elevation at its own 3:2 shape, nothing cropped, and as big as still fits on one screen */
 .about-photo-wrap { max-width: min(94vw, 76rem, 140svh) !important; }
 .about-photo-wrap .about-photo { aspect-ratio: 3 / 2 !important; }
+
+/* Header: the button reads "Enquire now" on phones and tablets too, not "ENQ" */
+@media (max-width: 1023px) {
+  .ab-nav .ab-cta { width: auto; padding: 0 0.9rem !important; font-size: 0.6875rem; letter-spacing: 0.1em; }
+  .ab-nav .ab-cta .ab-cta-full { display: inline; }
+  .ab-nav .ab-cta .ab-cta-short { display: none; }
+}
+/* Scroll counter: keep it inside the empty side margin so it never sits on text */
+.ab-progress { left: calc(var(--gutter) / 2) !important; }
+/* the Amenities slides travel edge to edge, so it steps aside there */
+.ab-progress { transition: opacity 0.4s; }
+html[data-bloom] .ab-progress { opacity: 0; }
+/* Amenities on phones and tablets: the script's swash no longer hangs out past the heading */
+@media (max-width: 899px) { .ph-script { padding-left: 1.2em; } }
