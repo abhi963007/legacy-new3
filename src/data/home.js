@@ -5,7 +5,8 @@ export const HERO = {
   script: `by Ananda Homes`,
   labelLeft: `Manikonda`,
   labelRight: `Hyderabad`,
-  marquee: [`2 BHK`, `2.5 BHK`, `3 BHK`],
+  // Running BHK line hidden at the client's request. To restore: [`2 BHK`, `2.5 BHK`, `3 BHK`]
+  marquee: [],
   imageSrc: `/images/lg-towers-1600.webp`,
   imageAlt: `The Legacey: all 12 G+24 towers and the clubhouse in full view`,
   cta: {
