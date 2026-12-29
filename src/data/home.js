@@ -7,7 +7,7 @@ export const HERO = {
   labelRight: `Hyderabad`,
   marquee: [`2 BHK`, `2.5 BHK`, `3 BHK`],
   imageSrc: `/images/lg-towers-1600.webp`,
-  imageAlt: `The Legacey: all 12 G+22 towers and the clubhouse in full view`,
+  imageAlt: `The Legacey: all 12 G+24 towers and the clubhouse in full view`,
   cta: {
     text: `Enquire now`,
     href: `#footer`,
@@ -23,15 +23,11 @@ export const ABOUT = {
   // Key stats: each appears only here on the home page.
   stats: [
     { value: `18.1`, label: `Acres` },
-    { value: `12`, label: `G+22 towers` },
+    { value: `12`, label: `G+24 towers` },
     { value: `2`, label: `Clubhouses · 1 Lakh+ sft` },
     { value: `100+`, label: `Amenities` },
   ],
   items: [
-    {
-      imageSrc: `/images/lg-aerial-1600.webp`,
-      imageAlt: `Aerial view of The Legacey gated community`,
-    },
     {
       imageSrc: `/images/lg-hero-night-1600.webp`,
       imageAlt: `The Legacey towers lit up at night`,
@@ -47,15 +43,15 @@ export const MISSION_VISION = {
       label: `Open, green living`,
       quote: `Landscaped walkways, double-height entrance lobbies and wide open courtyards — room to breathe, every day.`,
       role: `The Legacey by Ananda Homes`,
-      images: [`/images/lg-cam-09-1600.webp`, `/images/lg-courtyard-1600.webp`],
-      alt: `A landscaped atrium, and the central courtyard at The Legacey`,
+      images: [`/images/lg-courtyard-1600.webp`, `/images/lg-towers-1600.webp`],
+      alt: `The central courtyard and towers of The Legacey`,
     },
     {
       label: `Built to last`,
       quote: `Ananda Homes' flagship project — TS RERA registered and planned for lasting value, for generations.`,
       role: `TS RERA No: P02400008615`,
-      images: [`/images/lg-exterior-1600.webp`, `/images/lg-quote-1600.webp`],
-      alt: `The Legacey exterior, and the clubhouse at twilight`,
+      images: [`/images/lg-clubhouse-1600.webp`, `/images/lg-architecture-1600.webp`],
+      alt: `The clubhouse and towers of The Legacey`,
     },
   ],
 };
@@ -71,24 +67,24 @@ export const SERVICES = {
       title: `2 BHK residences`,
       description: `1,295 — 1,460 sft. Easy everyday living with efficient kitchens.`,
       href: `/residences?type=2-bhk`,
-      imageSrc: `/images/lg-cam-03-1600.webp`,
-      imageAlt: `A bright bedroom opening onto a balcony`,
+      imageSrc: `/images/lg-cta-1600.webp`,
+      imageAlt: `A tower at The Legacey seen from the landscaped walk`,
     },
     {
       tag: `2.5 BHK`,
       title: `2.5 BHK residences`,
       description: `1,495 — 1,620 sft. A dedicated study for work or play.`,
       href: `/residences?type=2-5-bhk`,
-      imageSrc: `/images/lg-cam-07-1600.webp`,
-      imageAlt: `A double-height living and dining space`,
+      imageSrc: `/images/lg-hero-day-1600.webp`,
+      imageAlt: `The Legacey towers and clubhouse across the pool`,
     },
     {
       tag: `3 BHK`,
       title: `3 BHK residences`,
       description: `1,680 — 2,150 sft. Corner balconies and open views.`,
       href: `/residences?type=3-bhk`,
-      imageSrc: `/images/lg-terrace-1600.webp`,
-      imageAlt: `A private terrace with open views`,
+      imageSrc: `/images/lg-aerial-1600.webp`,
+      imageAlt: `Aerial view of The Legacey gated community`,
     },
   ],
 };
@@ -180,13 +176,13 @@ export const AMENITIES = {
     {
       name: `High-Rise Views`,
       href: `/#amenities`,
-      location: `G+22`,
+      location: `G+24`,
       imageSrc: `/images/lg-towers-1600.webp`,
-      badge: `G+22`,
+      badge: `G+24`,
       period: `Open views`,
       description: `Upper-floor homes with open, unobstructed views over green surroundings.`,
       specs: [
-        { label: `Floors`, value: `G+22` },
+        { label: `Floors`, value: `G+24` },
         { label: `Views`, value: `Open` },
         { label: `Balconies`, value: `Private` },
       ],
@@ -201,8 +197,39 @@ export const PROMISE_GALLERY = {
   quote: `A home built to be handed down — Legacey for generations.`,
   credit: `TS RERA No: P02400008615`,
   imageSrc: `/images/lg-clubhouse-gallery.webp`,
-  imageAlt: `The Legacey signature clubhouse and G+22 towers`,
+  imageAlt: `The Legacey signature clubhouse and G+24 towers`,
+  heading: `Gallery`,
   items: [
+    {
+      title: `The clubhouse`,
+      imageSrc: `/images/lg-clubhouse-gallery.webp`,
+      imageAlt: `The Legacey signature clubhouse and G+24 towers`,
+    },
+    {
+      title: `Aerial view`,
+      imageSrc: `/images/lg-aerial-1600.webp`,
+      imageAlt: `Aerial view of The Legacey`,
+    },
+    {
+      title: `Towers`,
+      imageSrc: `/images/lg-towers-1600.webp`,
+      imageAlt: `The Legacey towers in the evening`,
+    },
+    {
+      title: `Evening by the pool`,
+      imageSrc: `/images/lg-hero-night-1600.webp`,
+      imageAlt: `The towers lit up beside the pool`,
+    },
+    {
+      title: `Clubhouse lawns`,
+      imageSrc: `/images/lg-architecture-1600.webp`,
+      imageAlt: `The clubhouse seen from the lawns`,
+    },
+    {
+      title: `Clubhouse at dusk`,
+      imageSrc: `/images/lg-clubhouse-1600.webp`,
+      imageAlt: `The clubhouse and towers at dusk`,
+    },
     {
       title: `Sunlit terraces`,
       imageSrc: `/images/lg-cam-02-1600.webp`,
@@ -234,7 +261,7 @@ export const CTA = {
   imageSrc: `/images/lg-cta-1600.webp`,
   wideImageSrc: `/images/lg-cta-wide.webp`,
   poster: `/images/lg-cta-1600.webp`,
-  imageAlt: `The Legacey G+22 towers, shaded pergola walkways and landscaped courtyard`,
+  imageAlt: `The Legacey G+24 towers, shaded pergola walkways and landscaped courtyard`,
   primaryButton: {
     text: `Enquire now`,
     href: `#footer`,

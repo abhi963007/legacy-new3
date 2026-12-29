@@ -266,3 +266,24 @@ html[data-bloom] .ab-nav-actions a, html[data-bloom] .ab-nav-actions button { ba
   html[data-bloom] .ab-logo-link { left: calc(50% - 2.25rem); }
 }
 @media (prefers-reduced-motion: reduce) { .ab-logo-link { transition: none; } }
+
+/* Hero title sits higher */
+.hero-content { padding-top: 6rem; }
+@media (min-width: 1024px) {
+  .hero-content { padding-top: clamp(2.25rem, 4vh, 3.25rem); }
+}
+/* Below the desktop layout the hero title is always centred */
+@media (max-width: 1023px) {
+  .hero-sides { display: flex !important; justify-content: center; }
+}
+/* About: one picture, shaped like the render so the full elevation shows */
+.about-photo-wrap { max-width: min(92vw, 40rem) !important; }
+.about-photo-wrap .about-photo { aspect-ratio: 10 / 9; }
+.gw-heading {
+  margin-bottom: clamp(1.5rem, 3vw, 2.5rem);
+  text-align: center;
+  font-family: var(--font-heading);
+  font-size: clamp(2.25rem, 4.5vw, 3.75rem);
+  line-height: 1;
+  text-transform: uppercase;
+}

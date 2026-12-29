@@ -42,7 +42,7 @@ export default function ResidencesPage() {
         text="Twenty-five thoughtfully planned floor plans across Towers 1–12, from 1,295 to 2,150 sft."
         image={REAL.residencesHero}
         imageAlt="The Legacey central courtyard and towers"
-        chips={[`${RESIDENCES.length} floor plans`, "12 G+22 towers", `RERA P02400008615`]}
+        chips={[`${RESIDENCES.length} floor plans`, "12 G+24 towers", `RERA P02400008615`]}
       />
 
       <section id="units" className="ip-section">

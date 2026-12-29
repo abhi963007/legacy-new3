@@ -50,6 +50,9 @@ const GalleryWindowMerge = ({
   items = DEFAULT_ITEMS,
   ariaLabel,
   className,
+  // Set to true to bring back the full-screen split-window Clubhouse intro.
+  showIntro = false,
+  heading,
 }) => {
   const pinRef = useRef(null);
   const sectionRef = useRef(null);
@@ -136,7 +139,7 @@ const GalleryWindowMerge = ({
         className,
       )}
     >
-      {!reduceMotion && (
+      {showIntro && !reduceMotion && (
         <div ref={pinRef} className="relative hidden h-[300svh] lg:block">
           <div className="sticky top-0 h-svh w-full overflow-hidden">
             <motion.div
@@ -226,6 +229,7 @@ const GalleryWindowMerge = ({
           </div>
         </div>
       )}
+      {showIntro && (
       <div
         ref={mobileImageRef}
         className={cn(
@@ -317,8 +321,10 @@ const GalleryWindowMerge = ({
           </div>
         )}
       </div>
+      )}
       {count > 0 && (
-        <div className="mx-auto mt-[var(--section-space)] w-[var(--container)]">
+        <div className={cn(`mx-auto w-[var(--container)]`, showIntro && `mt-[var(--section-space)]`)}>
+          {heading && <h2 className="gw-heading">{heading}</h2>}
           <div ref={emblaRef} className="overflow-hidden">
             <ul className="flex">
               {items.map((e, t) => (
