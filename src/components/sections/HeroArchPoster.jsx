@@ -44,6 +44,7 @@ const Sunburst = ({ className }) => (
 const HeroArchPosterInner = ({
   title = `Villa Solenne`,
   script = `Sitges`,
+  scriptLogo = ``,
   labelLeft = `A place`,
   labelRight = `to return to`,
   marquee = [`By day`, `By night`],
@@ -228,7 +229,24 @@ const HeroArchPosterInner = ({
                     t < titleWords.length - 1 ? ` ` : null,
                   ])}
                 </div>
-                {script && (
+                {scriptLogo ? (
+                  <motion.img
+                    src={scriptLogo}
+                    alt=""
+                    initial={{
+                      clipPath: `inset(0% 100% 0% 0%)`,
+                    }}
+                    animate={{
+                      clipPath: `inset(0% 0% 0% 0%)`,
+                    }}
+                    transition={{
+                      duration: 0.8,
+                      ease: EASE_IN_OUT,
+                      delay: introDelay + 0.55,
+                    }}
+                    className="hero-logo"
+                  />
+                ) : script && (
                   <motion.p
                     initial={{
                       clipPath: `inset(-30% 140% -30% -40%)`,
@@ -241,7 +259,7 @@ const HeroArchPosterInner = ({
                       ease: EASE_IN_OUT,
                       delay: introDelay + 0.55,
                     }}
-                    className="mt-[0.1em] self-center -rotate-6 whitespace-nowrap font-[family-name:var(--font-script)] text-[clamp(1.5rem,2.6vw,2.4rem)] leading-none normal-case"
+                    className="hero-byline mt-[0.1em] self-center -rotate-6 whitespace-nowrap font-[family-name:var(--font-script)] text-[clamp(1.5rem,2.6vw,2.4rem)] leading-none normal-case"
                   >
                     {script}
                   </motion.p>
@@ -460,7 +478,31 @@ const HeroArchPosterInner = ({
                     ])}
                   </div>
                 </h1>
-                {script && (
+                {scriptLogo ? (
+                  <motion.img
+                    src={scriptLogo}
+                    alt="Ananda Homes"
+                    initial={
+                      reduceMotion
+                        ? false
+                        : {
+                            clipPath: `inset(0% 100% 0% 0%)`,
+                            opacity: 0,
+                          }
+                    }
+                    animate={{
+                      clipPath: `inset(0% 0% 0% 0%)`,
+                      opacity: 1,
+                    }}
+                    transition={{
+                      duration: 0.9,
+                      ease: EASE_IN_OUT,
+                      delay: scriptDelay,
+                      opacity: { duration: 0.05, delay: scriptDelay },
+                    }}
+                    className="hero-logo"
+                  />
+                ) : script && (
                   <motion.p
                     aria-hidden="true"
                     initial={
@@ -481,7 +523,7 @@ const HeroArchPosterInner = ({
                       delay: scriptDelay,
                       opacity: { duration: 0.05, delay: scriptDelay },
                     }}
-                    className="pointer-events-none mt-[0.1em] self-center whitespace-nowrap font-[family-name:var(--font-script)] text-[length:12.5vw] leading-none normal-case -rotate-6 lg:text-[length:calc(var(--text-display)*0.5)]"
+                    className="hero-byline pointer-events-none mt-[0.1em] self-center whitespace-nowrap font-[family-name:var(--font-script)] text-[length:12.5vw] leading-none normal-case -rotate-6 lg:text-[length:calc(var(--text-display)*0.5)]"
                   >
                     {script}
                   </motion.p>
@@ -641,13 +683,22 @@ const HeroArchPoster = (props) => {
         }),
       );
     }
+    if (props.scriptLogo) {
+      loads.push(
+        new Promise((res) => {
+          const img = new Image();
+          img.onload = img.onerror = () => res();
+          img.src = props.scriptLogo;
+        }),
+      );
+    }
     Promise.all(loads).then(go);
     const t = setTimeout(go, 2500);
     return () => {
       alive = false;
       clearTimeout(t);
     };
-  }, [props.imageSrc]);
+  }, [props.imageSrc, props.scriptLogo]);
   if (!ready) {
     return (
       <section

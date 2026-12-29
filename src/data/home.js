@@ -3,6 +3,8 @@
 export const HERO = {
   title: `The Legacey`,
   script: `by Ananda Homes`,
+  // Company logo, used instead of the script text when public/brand/ananda-homes-logo.png exists.
+  scriptLogo: __ANANDA_LOGO__ ? `/brand/ananda-homes-logo.png` : ``,
   labelLeft: `Manikonda`,
   labelRight: `Hyderabad`,
   // Running BHK line hidden at the client's request. To restore: [`2 BHK`, `2.5 BHK`, `3 BHK`]
@@ -30,8 +32,8 @@ export const ABOUT = {
   ],
   items: [
     {
-      imageSrc: `/images/lg-hero-night-1600.webp`,
-      imageAlt: `The Legacey towers lit up at night`,
+      imageSrc: `/images/lg-towers-1600.webp`,
+      imageAlt: `Tower elevation of The Legacey: the G+24 towers and the clubhouse`,
     },
   ],
 };
@@ -217,14 +219,9 @@ export const PROMISE_GALLERY = {
       imageAlt: `The Legacey towers in the evening`,
     },
     {
-      title: `Evening by the pool`,
-      imageSrc: `/images/lg-hero-night-1600.webp`,
-      imageAlt: `The towers lit up beside the pool`,
-    },
-    {
-      title: `Clubhouse lawns`,
-      imageSrc: `/images/lg-architecture-1600.webp`,
-      imageAlt: `The clubhouse seen from the lawns`,
+      title: `Landscaped walk`,
+      imageSrc: `/images/lg-cta-wide.webp`,
+      imageAlt: `A G+24 tower above the landscaped walk`,
     },
     {
       title: `Clubhouse at dusk`,

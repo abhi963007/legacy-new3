@@ -287,3 +287,25 @@ html[data-bloom] .ab-nav-actions a, html[data-bloom] .ab-nav-actions button { ba
   line-height: 1;
   text-transform: uppercase;
 }
+
+/* ===== Client feedback: hero high on every width, byline centred, full tower elevation ===== */
+/* abinandana.css pushes the title much lower with !important, so this has to use it too */
+.hero-content { padding-top: clamp(6.25rem, 11svh, 7rem) !important; }
+/* a smaller title, so it and the logo sit in the sky above the towers */
+#hero .hero-content h1 { font-size: min(22vw, 10svh) !important; }
+@media (min-width: 640px) {
+  #hero .hero-content h1 { width: max-content !important; white-space: nowrap; font-size: min(13vw, 13.5svh) !important; }
+}
+/* very wide, short windows crop the sky away: keep more of the top of the picture */
+@media (min-aspect-ratio: 2/1) { #hero img.object-cover { object-position: 50% 25% !important; } }
+/* the script font's swash hangs left of its box: nudge so the visible letters sit centred */
+.hero-byline { position: relative; left: 0.34em; }
+/* Ananda Homes logo (only rendered once the file has been added) */
+.hero-logo { display: block; width: auto; height: auto; max-height: clamp(3.75rem, 12svh, 7.5rem); max-width: min(62vw, 20rem); margin-top: 0.6rem;
+  /* soft dark halo so the small white lettering reads over the lit towers */
+  filter: drop-shadow(0 1px 2px rgba(6, 14, 34, 0.95)) drop-shadow(0 0 16px rgba(6, 14, 34, 0.85)); }
+.hero-splash .hero-logo { max-height: 3.5rem; margin-top: 0.5rem; }
+@media (max-width: 639px) { .hero-content .hero-logo { max-height: 9svh; } }
+/* About: the elevation at its own 3:2 shape, nothing cropped, and as big as still fits on one screen */
+.about-photo-wrap { max-width: min(94vw, 76rem, 140svh) !important; }
+.about-photo-wrap .about-photo { aspect-ratio: 3 / 2 !important; }
