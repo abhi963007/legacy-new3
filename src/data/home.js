@@ -225,11 +225,6 @@ export const PROMISE_GALLERY = {
       imageAlt: `The lit entrance gate of The Legacey in the evening`,
     },
     {
-      title: `The clubhouse`,
-      imageSrc: `/images/lg-clubhouse-gallery.webp`,
-      imageAlt: `The Legacey signature clubhouse and G+24 towers`,
-    },
-    {
       title: `Central greens`,
       imageSrc: `/images/lg-courtyard-aerial-1600.webp`,
       imageAlt: `Lawns, courts and a pool between the towers`,
