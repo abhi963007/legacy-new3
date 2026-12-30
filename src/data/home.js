@@ -21,7 +21,7 @@ export const ABOUT = {
   title: `About The Legacey`,
   label: `About the project`,
   placeTitle: `Manikonda's Biggest Gated Community`,
-  description: `Ananda Homes' crowning jewel — planned for timeless living, generous open space and lasting value.`,
+  description: `Ananda Homes' crowning jewel, planned for timeless living, generous open space and lasting value.`,
   descriptionHighlight: `timeless living,`,
   // Key stats: each appears only here on the home page.
   stats: [
