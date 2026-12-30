@@ -1,3 +1,4 @@
+import { useEffect, useState } from "react";
 import { useParams, Navigate } from "react-router-dom";
 import { motion } from "motion/react";
 import { findResidence, MASTER_PLAN, RESIDENCES } from "../data/residences";
@@ -9,6 +10,7 @@ import ScrollText from "../components/inner/ScrollText";
 import Reveal from "../components/inner/Reveal";
 import TiltCard from "../components/inner/TiltCard";
 import Marquee from "../components/inner/Marquee";
+import PlanViewer from "../components/inner/PlanViewer";
 import ParallaxImage from "../components/inner/ParallaxImage";
 import { EASE } from "../components/inner/motion";
 import { IMAGES } from "../components/inner/images";
@@ -16,6 +18,9 @@ import { IMAGES } from "../components/inner/images";
 export default function ResidenceDetailPage() {
   const { id } = useParams();
   const r = findResidence(id);
+  // which plan the full-screen viewer shows; null while it is closed
+  const [viewing, setViewing] = useState(null);
+  useEffect(() => setViewing(null), [id]);
   if (!r) return <Navigate to="/residences" replace />;
   const similar = r.similar.map(findResidence).filter(Boolean).slice(0, 3);
   const facts = [
@@ -30,6 +35,17 @@ export default function ResidenceDetailPage() {
   ];
   const idx = RESIDENCES.findIndex((x) => x.id === r.id);
   const next = RESIDENCES[(idx + 1) % RESIDENCES.length];
+  const views = [
+    { label: "This flat", src: r.image, alt: `Floor plan of the ${r.area} ${r.typeLabel}` },
+    ...r.plans.map((p) => ({ label: p.label, src: p.src, alt: `Typical floor plan, ${p.label}` })),
+    { label: "Master plan", src: MASTER_PLAN, alt: "Master plan of The Legacey" },
+  ];
+  // links keep their address (open in a new tab still works); a plain click opens the viewer
+  const view = (src) => (e) => {
+    if (e.ctrlKey || e.metaKey || e.shiftKey) return;
+    e.preventDefault();
+    setViewing(views.findIndex((v) => v.src === src));
+  };
 
   return (
     <PageShell>
@@ -52,14 +68,15 @@ export default function ResidenceDetailPage() {
                 <span>Submit a request</span>
                 <span className="ip-submit-arrow" aria-hidden="true">→</span>
               </a>
-              <a className="ip-link-btn" href={r.plans[0].src} target="_blank" rel="noopener">
-                Open the full floor plan ↗
+              <a className="ip-link-btn" href={r.plans[0].src} target="_blank" rel="noopener" onClick={view(r.plans[0].src)}>
+                Open the full floor plan
               </a>
             </div>
           </div>
           <div className="pd-overview-media">
-            <a href={r.image} target="_blank" rel="noopener" className="rs-plan rs-plan-unit" aria-label="Open this floor plan">
+            <a href={r.image} target="_blank" rel="noopener" className="rs-plan rs-plan-unit" aria-label="Enlarge this floor plan" onClick={view(r.image)}>
               <img src={r.image} alt={`Floor plan of the ${r.area} ${r.typeLabel}`} />
+              <span className="rs-plan-hint">Tap to enlarge</span>
             </a>
           </div>
         </div>
@@ -85,7 +102,7 @@ export default function ResidenceDetailPage() {
           {r.plans.map((p) => (
             <figure key={p.src} className="rs-typical-plan">
               <figcaption className="ip-label">{p.label}</figcaption>
-              <a href={p.src} target="_blank" rel="noopener" className="rs-plan" aria-label={`Open the ${p.label} floor plan`}>
+              <a href={p.src} target="_blank" rel="noopener" className="rs-plan" aria-label={`Enlarge the ${p.label} floor plan`} onClick={view(p.src)}>
                 <img src={p.src} alt={`Typical floor plan, ${p.label}`} loading="lazy" width="1600" height="900" />
               </a>
             </figure>
@@ -113,7 +130,7 @@ export default function ResidenceDetailPage() {
           </div>
           <div className="rs-diagram">
             <p className="ip-label">Master plan · {r.block}</p>
-            <a href={MASTER_PLAN} target="_blank" rel="noopener" className="rs-diagram-box" aria-label="Open the master plan">
+            <a href={MASTER_PLAN} target="_blank" rel="noopener" className="rs-diagram-box" aria-label="Enlarge the master plan" onClick={view(MASTER_PLAN)}>
               <img src={MASTER_PLAN} alt="Master plan of The Legacey showing Towers 1 to 12 and both clubhouses" loading="lazy" width="1600" height="1197" />
             </a>
           </div>
@@ -167,6 +184,8 @@ export default function ResidenceDetailPage() {
           </p>
         </div>
       </section>
+
+      <PlanViewer plans={views} index={viewing} onIndex={setViewing} onClose={() => setViewing(null)} />
     </PageShell>
   );
 }
