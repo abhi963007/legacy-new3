@@ -65,6 +65,7 @@ export const VERANDA = {
   titleLead: `Verandah is`,
   titleMain: `an Emotion`,
   text: `At The Legacey, our verandahs blend indoor comfort with outdoor charm, reducing the need for artificial lighting and cooling. They act as thermal buffers, shielding your home from extreme temperatures, and are designed for easy maintenance.`,
+  points: [`Natural light`, `Thermal buffer`, `Easy maintenance`],
   notes: [
     `All interior work and false ceiling designs are shown for illustrative purposes only.`,
     `The availability and size of verandahs vary between flats. The final availability of verandahs is indicated on the floor plans.`,
