@@ -39,10 +39,10 @@ export default function ResidencesPage() {
         label="The Legacey · Manikonda"
         title="Residences"
         script="2 · 2.5 · 3 BHK"
-        text="Twenty-five thoughtfully planned floor plans across Towers 1–12, from 1,295 to 2,150 sft."
+        text="Nineteen flat sizes across Towers 1–12, from 1,295 to 2,215 sft."
         image={REAL.residencesHero}
         imageAlt="The Legacey central courtyard and towers"
-        chips={[`${RESIDENCES.length} floor plans`, "12 G+24 towers", `RERA P02400008615`]}
+        chips={[`${RESIDENCES.length} flat sizes`, "12 G+24 towers", `RERA P02400008615`]}
       />
 
       <section id="units" className="ip-section">
@@ -86,8 +86,7 @@ export default function ResidencesPage() {
               <TiltCard key={r.id} delay={(i % 3) * 0.08}>
                 <a href={`/residences/${r.id}`} className="rs-card">
                   <span className="rs-card-media">
-                    <img src={r.image} srcSet={`${r.image.replace("-1600", "-800")} 800w, ${r.image} 1600w`} sizes="(min-width: 900px) 30vw, 90vw" alt={`Floor plan of residence ${r.id}`} loading="lazy" />
-                    <span className="rs-card-id">{r.id}</span>
+                    <img src={r.image} alt={`Floor plan of the ${r.area} ${r.typeLabel}`} loading="lazy" />
                   </span>
                   <span className="rs-card-body">
                     <span className="ip-label">{r.typeLabel}</span>

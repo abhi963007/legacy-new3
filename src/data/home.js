@@ -62,7 +62,7 @@ export const MISSION_VISION = {
 export const SERVICES = {
   label: `Residences`,
   title: `2, 2.5 & 3 BHK Residences`,
-  description: `Efficient layouts, bright living spaces and private balconies — from 1,295 to 2,150 sft.`,
+  description: `Efficient layouts, bright living spaces and private balconies — from 1,295 to 2,215 sft.`,
   points: [`2 BHK`, `2.5 BHK`, `3 BHK`],
   items: [
     {
@@ -76,7 +76,7 @@ export const SERVICES = {
     {
       tag: `2.5 BHK`,
       title: `2.5 BHK residences`,
-      description: `1,495 — 1,620 sft. A dedicated study for work or play.`,
+      description: `1,445 sft. A dedicated study for work or play.`,
       href: `/residences?type=2-5-bhk`,
       imageSrc: `/images/lg-hero-day-1600.webp`,
       imageAlt: `The Legacey towers and clubhouse across the pool`,
@@ -84,7 +84,7 @@ export const SERVICES = {
     {
       tag: `3 BHK`,
       title: `3 BHK residences`,
-      description: `1,680 — 2,150 sft. Corner balconies and open views.`,
+      description: `1,495 — 2,215 sft. Three bedrooms, with a sit-out or balcony.`,
       href: `/residences?type=3-bhk`,
       imageSrc: `/images/lg-aerial-1600.webp`,
       imageAlt: `Aerial view of The Legacey gated community`,

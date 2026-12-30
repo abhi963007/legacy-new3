@@ -51,6 +51,6 @@ export const ENQUIRE_CTA = { text: "Enquire now", href: "/contact-us" };
 /** Unit types (match the `type` field of the residences data). */
 export const UNIT_TYPES = [
   { slug: "2-bhk", label: "2 BHK", area: "1,295 — 1,460 sft" },
-  { slug: "2-5-bhk", label: "2.5 BHK", area: "1,495 — 1,620 sft" },
-  { slug: "3-bhk", label: "3 BHK", area: "1,680 — 2,150 sft" },
+  { slug: "2-5-bhk", label: "2.5 BHK", area: "1,445 sft" },
+  { slug: "3-bhk", label: "3 BHK", area: "1,495 — 2,215 sft" },
 ];

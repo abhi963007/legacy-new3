@@ -33,7 +33,7 @@ export default function ContactPage() {
   const values = useMemo(
     () =>
       unit
-        ? { message: `I'm interested in residence ${unit.id} (${unit.typeLabel}, ${unit.area}, ${unit.block}). Please share the details.` }
+        ? { message: `I'm interested in the ${unit.area} ${unit.typeLabel} in ${unit.block}. Please share the details.` }
         : {},
     [unit],
   );

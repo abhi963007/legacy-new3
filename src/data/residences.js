@@ -1,19 +1,20 @@
-// Residences (25 units across Towers 1–12), migrated from the original Legacey site.
+// Flat sizes across Towers 1–12, read off the official typical floor plans at thelegacey.com.
+// id = saleable area in sq.ft. Plan pictures in public/plans are cut from those tower plans.
 export const RESIDENCES = [
   {
-    "id": "011",
+    "id": "1295",
     "order": 1,
     "type": "2-bhk",
     "typeLabel": "2 BHK Residence",
-    "block": "Tower 1 & 4",
+    "block": "Tower 11",
     "floor": "G+24 (Typical)",
     "bedrooms": 2,
     "area": "1,295 sq.ft",
     "areaNum": 1295,
-    "extras": "Balcony + Utility",
-    "facing": "East / West",
+    "extras": "Sit-out + utility",
+    "facing": "West Facing",
     "completion": "Under Construction (RERA: P02400008615)",
-    "description": "Thoughtfully designed 2 BHK residence in Towers 1 & 4 with smartly planned interiors, efficient kitchen, and views toward the 3+ acre central courtyard.",
+    "description": "A 2 BHK residence of 1,295 sq.ft in Tower 11, west facing, with sit-out and utility.",
     "benefits": [
       "2 Club Houses (1L+ Sft)",
       "3+ Acre Courtyard",
@@ -24,78 +25,38 @@ export const RESIDENCES = [
       "Library & Indoor Games",
       "RERA P02400008615"
     ],
-    "image": "/images/lg-unit-011-1600.webp",
+    "image": "/plans/unit-1295.webp",
     "gallery": [
       "/images/lg-spa-1600.webp",
       "/images/lg-courtyard-1600.webp",
       "/images/lg-clubhouse-1600.webp"
     ],
-    "pdf": "/docs/6a3526a9f0bb965967883ea1_011apt_compressed.pdf",
-    "diagram": "/svg/6a249dc092c518a59f92b1f1_diagram_block-1.svg",
-    "compass": "-165deg",
+    "plans": [
+      {
+        "label": "Tower 11",
+        "src": "/plans/tower-11.webp"
+      }
+    ],
     "similar": [
-      "012",
-      "031",
-      "032",
-      "033",
-      "034"
+      "1330",
+      "1460",
+      "1445"
     ]
   },
   {
-    "id": "012",
+    "id": "1330",
     "order": 2,
     "type": "2-bhk",
     "typeLabel": "2 BHK Residence",
-    "block": "Tower 2, 3 & 6",
+    "block": "Tower 11",
     "floor": "G+24 (Typical)",
     "bedrooms": 2,
     "area": "1,330 sq.ft",
     "areaNum": 1330,
-    "extras": "Balcony + Utility",
-    "facing": "North / East",
-    "completion": "Under Construction (RERA: P02400008615)",
-    "description": "Spacious 2 BHK layout across Towers 2, 3 & 6 offering balanced natural light, serene bath suites, and direct access to dual clubhouses.",
-    "benefits": [
-      "2 Club Houses (1L+ Sft)",
-      "3+ Acre Courtyard",
-      "Double-Height Lobby",
-      "Swimming & Kid's Pool",
-      "Gym & Yoga Studio",
-      "Badminton & Cricket Net",
-      "Library & Indoor Games",
-      "RERA P02400008615"
-    ],
-    "image": "/images/lg-unit-012-1600.webp",
-    "gallery": [
-      "/images/lg-spa-1600.webp",
-      "/images/lg-courtyard-1600.webp",
-      "/images/lg-clubhouse-1600.webp"
-    ],
-    "pdf": "/docs/6a3526b31c1ec9d9ae5fd224_012apt_compressed.pdf",
-    "diagram": "/svg/6a249dc092c518a59f92b1f1_diagram_block-1.svg",
-    "compass": "-165deg",
-    "similar": [
-      "011",
-      "031",
-      "032",
-      "033",
-      "034"
-    ]
-  },
-  {
-    "id": "031",
-    "order": 3,
-    "type": "2-bhk",
-    "typeLabel": "2 BHK Residence",
-    "block": "Tower 5",
-    "floor": "G+24 (Typical)",
-    "bedrooms": 2,
-    "area": "1,385 sq.ft",
-    "areaNum": 1385,
-    "extras": "2 Balconies",
+    "extras": "Sit-out + utility",
     "facing": "East Facing",
     "completion": "Under Construction (RERA: P02400008615)",
-    "description": "Well-ventilated 2 BHK residence in Tower 5 combining everyday functionality, designer detailing, and proximity to the jogging track.",
+    "description": "A 2 BHK residence of 1,330 sq.ft in Tower 11, east facing, with sit-out and utility.",
     "benefits": [
       "2 Club Houses (1L+ Sft)",
       "3+ Acre Courtyard",
@@ -106,78 +67,38 @@ export const RESIDENCES = [
       "Library & Indoor Games",
       "RERA P02400008615"
     ],
-    "image": "/images/lg-unit-031-1600.webp",
+    "image": "/plans/unit-1330.webp",
     "gallery": [
       "/images/lg-spa-1600.webp",
       "/images/lg-courtyard-1600.webp",
       "/images/lg-clubhouse-1600.webp"
     ],
-    "pdf": "/docs/6a3526bf7f19ea8c0300bf0a_031apt_compressed.pdf",
-    "diagram": "/svg/6a249dc07389bd93e6e1fb31_diagram_block-3.svg",
-    "compass": "-135deg",
+    "plans": [
+      {
+        "label": "Tower 11",
+        "src": "/plans/tower-11.webp"
+      }
+    ],
     "similar": [
-      "011",
-      "012",
-      "032",
-      "033",
-      "034"
+      "1295",
+      "1460",
+      "1445"
     ]
   },
   {
-    "id": "032",
-    "order": 4,
-    "type": "2-bhk",
-    "typeLabel": "2 BHK Residence",
-    "block": "Tower 7",
-    "floor": "G+24 (Typical)",
-    "bedrooms": 2,
-    "area": "1,410 sq.ft",
-    "areaNum": 1410,
-    "extras": "Wide Balcony",
-    "facing": "North Facing",
-    "completion": "Under Construction (RERA: P02400008615)",
-    "description": "Modern 2 BHK floor plan in Tower 7 overlooking landscaped avenues with effortless indoor-outdoor flow and smart space utilization.",
-    "benefits": [
-      "2 Club Houses (1L+ Sft)",
-      "3+ Acre Courtyard",
-      "Double-Height Lobby",
-      "Swimming & Kid's Pool",
-      "Gym & Yoga Studio",
-      "Badminton & Cricket Net",
-      "Library & Indoor Games",
-      "RERA P02400008615"
-    ],
-    "image": "/images/lg-unit-032-1600.webp",
-    "gallery": [
-      "/images/lg-spa-1600.webp",
-      "/images/lg-courtyard-1600.webp",
-      "/images/lg-clubhouse-1600.webp"
-    ],
-    "pdf": "/docs/6a3526cae16a19b5fba5606d_032apt_compressed.pdf",
-    "diagram": "/svg/6a249dc07389bd93e6e1fb31_diagram_block-3.svg",
-    "compass": "-135deg",
-    "similar": [
-      "011",
-      "012",
-      "031",
-      "033",
-      "034"
-    ]
-  },
-  {
-    "id": "033",
-    "order": 5,
-    "type": "2-bhk",
-    "typeLabel": "2 BHK Residence",
-    "block": "Tower 8 & 9",
+    "id": "1445",
+    "order": 3,
+    "type": "2-5-bhk",
+    "typeLabel": "2.5 BHK Residence",
+    "block": "Towers 7, 8, 9 & 10",
     "floor": "G+24 (Typical)",
     "bedrooms": 2,
     "area": "1,445 sq.ft",
     "areaNum": 1445,
-    "extras": "Courtyard View",
+    "extras": "Study + sit-out + utility",
     "facing": "East Facing",
     "completion": "Under Construction (RERA: P02400008615)",
-    "description": "Generously proportioned 2 BHK residence in Towers 8 & 9 positioned near Club House 1, swimming pool decks, and children's play areas.",
+    "description": "A 2.5 BHK residence of 1,445 sq.ft in Towers 7, 8, 9 & 10, east facing, with study, sit-out and utility.",
     "benefits": [
       "2 Club Houses (1L+ Sft)",
       "3+ Acre Courtyard",
@@ -188,119 +109,46 @@ export const RESIDENCES = [
       "Library & Indoor Games",
       "RERA P02400008615"
     ],
-    "image": "/images/lg-unit-033-1600.webp",
+    "image": "/plans/unit-1445.webp",
     "gallery": [
       "/images/lg-spa-1600.webp",
       "/images/lg-courtyard-1600.webp",
       "/images/lg-clubhouse-1600.webp"
     ],
-    "pdf": "/docs/6a3526d68691881407dea8a7_033apt_compressed.pdf",
-    "diagram": "/svg/6a249dc07389bd93e6e1fb31_diagram_block-3.svg",
-    "compass": "-135deg",
+    "plans": [
+      {
+        "label": "Tower 7",
+        "src": "/plans/tower-7.webp"
+      },
+      {
+        "label": "Tower 8 & 9",
+        "src": "/plans/tower-8-9.webp"
+      },
+      {
+        "label": "Tower 10",
+        "src": "/plans/tower-10.webp"
+      }
+    ],
     "similar": [
-      "011",
-      "012",
-      "031",
-      "032",
-      "034"
+      "1460",
+      "1495",
+      "1520"
     ]
   },
   {
-    "id": "034",
-    "order": 6,
+    "id": "1460",
+    "order": 4,
     "type": "2-bhk",
     "typeLabel": "2 BHK Residence",
-    "block": "Tower 10",
+    "block": "Tower 12",
     "floor": "G+24 (Typical)",
     "bedrooms": 2,
     "area": "1,460 sq.ft",
     "areaNum": 1460,
-    "extras": "Large Sit-out",
-    "facing": "West Facing",
-    "completion": "Under Construction (RERA: P02400008615)",
-    "description": "Expansive 2 BHK residence in Tower 10 featuring an airy living-dining hall, serene bedrooms, and scenic city-skyline vistas.",
-    "benefits": [
-      "2 Club Houses (1L+ Sft)",
-      "3+ Acre Courtyard",
-      "Double-Height Lobby",
-      "Swimming & Kid's Pool",
-      "Gym & Yoga Studio",
-      "Badminton & Cricket Net",
-      "Library & Indoor Games",
-      "RERA P02400008615"
-    ],
-    "image": "/images/lg-unit-034-1600.webp",
-    "gallery": [
-      "/images/lg-spa-1600.webp",
-      "/images/lg-courtyard-1600.webp",
-      "/images/lg-clubhouse-1600.webp"
-    ],
-    "pdf": "/docs/6a3526e3c863756e12114af0_034apt_compressed.pdf",
-    "diagram": "/svg/6a249dc07389bd93e6e1fb31_diagram_block-3.svg",
-    "compass": "-135deg",
-    "similar": [
-      "011",
-      "012",
-      "031",
-      "032",
-      "033"
-    ]
-  },
-  {
-    "id": "111",
-    "order": 7,
-    "type": "2-bhk",
-    "typeLabel": "2 BHK Residence",
-    "block": "Tower 11",
-    "floor": "G+24 (Typical)",
-    "bedrooms": 2,
-    "area": "1,310 sq.ft",
-    "areaNum": 1310,
-    "extras": "Balcony + Utility",
-    "facing": "North Facing",
-    "completion": "Under Construction (RERA: P02400008615)",
-    "description": "Comfortable 2 BHK apartment in Tower 11 featuring double-height grand lobby entry and calm landscaped surroundings.",
-    "benefits": [
-      "2 Club Houses (1L+ Sft)",
-      "3+ Acre Courtyard",
-      "Double-Height Lobby",
-      "Swimming & Kid's Pool",
-      "Gym & Yoga Studio",
-      "Badminton & Cricket Net",
-      "Library & Indoor Games",
-      "RERA P02400008615"
-    ],
-    "image": "/images/lg-unit-111-1600.webp",
-    "gallery": [
-      "/images/lg-spa-1600.webp",
-      "/images/lg-courtyard-1600.webp",
-      "/images/lg-clubhouse-1600.webp"
-    ],
-    "pdf": "/docs/6a3526ef9eea545fa969b41e_111apt_compressed.pdf",
-    "diagram": "/svg/6a249dc092c518a59f92b1f1_diagram_block-1.svg",
-    "compass": "-165deg",
-    "similar": [
-      "112",
-      "113",
-      "121",
-      "122",
-      "123"
-    ]
-  },
-  {
-    "id": "112",
-    "order": 8,
-    "type": "2-bhk",
-    "typeLabel": "2 BHK Residence",
-    "block": "Tower 12",
-    "floor": "G+24 (Typical)",
-    "bedrooms": 2,
-    "area": "1,430 sq.ft",
-    "areaNum": 1430,
-    "extras": "Deck Balcony",
+    "extras": "Sit-out + utility + puja",
     "facing": "East Facing",
     "completion": "Under Construction (RERA: P02400008615)",
-    "description": "Refined 2 BHK unit in Tower 12 crafted for professionals working across Gachibowli, HITEC City, and the Financial District.",
+    "description": "A 2 BHK residence of 1,460 sq.ft in Tower 12, east facing, with sit-out, utility and puja.",
     "benefits": [
       "2 Club Houses (1L+ Sft)",
       "3+ Acre Courtyard",
@@ -311,37 +159,38 @@ export const RESIDENCES = [
       "Library & Indoor Games",
       "RERA P02400008615"
     ],
-    "image": "/images/lg-unit-112-1600.webp",
+    "image": "/plans/unit-1460.webp",
     "gallery": [
       "/images/lg-spa-1600.webp",
       "/images/lg-courtyard-1600.webp",
       "/images/lg-clubhouse-1600.webp"
     ],
-    "pdf": "/docs/6a3526fbe16a19b5fba570d6_112apt_compressed.pdf",
-    "diagram": "/svg/6a249dc092c518a59f92b1f1_diagram_block-1.svg",
-    "compass": "-165deg",
+    "plans": [
+      {
+        "label": "Tower 12",
+        "src": "/plans/tower-12.webp"
+      }
+    ],
     "similar": [
-      "111",
-      "113",
-      "121",
-      "122",
-      "123"
+      "1330",
+      "1295",
+      "1445"
     ]
   },
   {
-    "id": "113",
-    "order": 9,
-    "type": "2-5-bhk",
-    "typeLabel": "2.5 BHK Residence",
-    "block": "Tower 1 & 4",
+    "id": "1495",
+    "order": 5,
+    "type": "3-bhk",
+    "typeLabel": "3 BHK Residence",
+    "block": "Tower 11",
     "floor": "G+24 (Typical)",
-    "bedrooms": 2.5,
+    "bedrooms": 3,
     "area": "1,495 sq.ft",
     "areaNum": 1495,
-    "extras": "+ Study Room",
+    "extras": "Sit-out + utility",
     "facing": "East Facing",
     "completion": "Under Construction (RERA: P02400008615)",
-    "description": "Versatile 2.5 BHK residence in Towers 1 & 4 featuring a dedicated home-office/study nook, efficient kitchen, and private balcony.",
+    "description": "A 3 BHK residence of 1,495 sq.ft in Tower 11, east facing, with sit-out and utility.",
     "benefits": [
       "2 Club Houses (1L+ Sft)",
       "3+ Acre Courtyard",
@@ -352,37 +201,38 @@ export const RESIDENCES = [
       "Library & Indoor Games",
       "RERA P02400008615"
     ],
-    "image": "/images/lg-unit-113-1600.webp",
+    "image": "/plans/unit-1495.webp",
     "gallery": [
       "/images/lg-spa-1600.webp",
       "/images/lg-courtyard-1600.webp",
       "/images/lg-clubhouse-1600.webp"
     ],
-    "pdf": "/docs/6a3527049c6bcdb06084310b_113apt_compressed.pdf",
-    "diagram": "/svg/6a249dc092c518a59f92b1f1_diagram_block-1.svg",
-    "compass": "-165deg",
+    "plans": [
+      {
+        "label": "Tower 11",
+        "src": "/plans/tower-11.webp"
+      }
+    ],
     "similar": [
-      "111",
-      "112",
-      "121",
-      "122",
-      "123"
+      "1520",
+      "1605",
+      "1615"
     ]
   },
   {
-    "id": "114",
-    "order": 10,
-    "type": "2-5-bhk",
-    "typeLabel": "2.5 BHK Residence",
-    "block": "Tower 2, 3 & 6",
+    "id": "1520",
+    "order": 6,
+    "type": "3-bhk",
+    "typeLabel": "3 BHK Residence",
+    "block": "Towers 1, 4, 7, 8, 9 & 10",
     "floor": "G+24 (Typical)",
-    "bedrooms": 2.5,
+    "bedrooms": 3,
     "area": "1,520 sq.ft",
     "areaNum": 1520,
-    "extras": "+ Study + Sit-out",
-    "facing": "North / East",
+    "extras": "Sit-out + utility",
+    "facing": "East / West",
     "completion": "Under Construction (RERA: P02400008615)",
-    "description": "Bright 2.5 BHK apartment in Towers 2, 3 & 6 designed for growing families seeking flexible workspace alongside tranquil living zones.",
+    "description": "A 3 BHK residence of 1,520 sq.ft in Towers 1, 4, 7, 8, 9 & 10, available east or west facing, with sit-out and utility.",
     "benefits": [
       "2 Club Houses (1L+ Sft)",
       "3+ Acre Courtyard",
@@ -393,80 +243,50 @@ export const RESIDENCES = [
       "Library & Indoor Games",
       "RERA P02400008615"
     ],
-    "image": "/images/lg-unit-114-1600.webp",
-    "gallery": [
-      "/images/lg-unit-114b-1600.webp",
-      "/images/lg-clubhouse-1600.webp",
-      "/images/lg-courtyard-1600.webp",
-      "/images/lg-spa-1600.webp"
-    ],
-    "pdf": "/docs/6a352711117b91ff138121bb_114apt_merged.pdf",
-    "diagram": "/svg/6a249dc092c518a59f92b1f1_diagram_block-1.svg",
-    "compass": "-165deg",
-    "similar": [
-      "011",
-      "012",
-      "031",
-      "032",
-      "033",
-      "034"
-    ]
-  },
-  {
-    "id": "121",
-    "order": 11,
-    "type": "2-5-bhk",
-    "typeLabel": "2.5 BHK Residence",
-    "block": "Tower 5",
-    "floor": "G+24 (Typical)",
-    "bedrooms": 2.5,
-    "area": "1,545 sq.ft",
-    "areaNum": 1545,
-    "extras": "+ Courtyard Deck",
-    "facing": "East Facing",
-    "completion": "Under Construction (RERA: P02400008615)",
-    "description": "Thoughtfully zoned 2.5 BHK layout in Tower 5 with a spacious living core, multi-purpose half room, and tranquil central courtyard vistas.",
-    "benefits": [
-      "2 Club Houses (1L+ Sft)",
-      "3+ Acre Courtyard",
-      "Double-Height Lobby",
-      "Swimming & Kid's Pool",
-      "Gym & Yoga Studio",
-      "Badminton & Cricket Net",
-      "Library & Indoor Games",
-      "RERA P02400008615"
-    ],
-    "image": "/images/lg-unit-121-1600.webp",
+    "image": "/plans/unit-1520.webp",
     "gallery": [
       "/images/lg-spa-1600.webp",
       "/images/lg-courtyard-1600.webp",
       "/images/lg-clubhouse-1600.webp"
     ],
-    "pdf": "/docs/6a35271bf0bb965967887b9a_121apt_compressed.pdf",
-    "diagram": "/svg/6a249dc045841096e87cf578_diagram_block-2.svg",
-    "compass": "-150deg",
+    "plans": [
+      {
+        "label": "Tower 1 & 4",
+        "src": "/plans/tower-1-4.webp"
+      },
+      {
+        "label": "Tower 7",
+        "src": "/plans/tower-7.webp"
+      },
+      {
+        "label": "Tower 8 & 9",
+        "src": "/plans/tower-8-9.webp"
+      },
+      {
+        "label": "Tower 10",
+        "src": "/plans/tower-10.webp"
+      }
+    ],
     "similar": [
-      "111",
-      "112",
-      "113",
-      "122",
-      "123"
+      "1495",
+      "1605",
+      "1615"
     ]
   },
   {
-    "id": "122",
-    "order": 12,
-    "type": "2-5-bhk",
-    "typeLabel": "2.5 BHK Residence",
-    "block": "Tower 7",
+    "id": "1605",
+    "order": 7,
+    "type": "3-bhk",
+    "typeLabel": "3 BHK Residence",
+    "block": "Tower 12",
     "floor": "G+24 (Typical)",
-    "bedrooms": 2.5,
-    "area": "1,565 sq.ft",
-    "areaNum": 1565,
-    "extras": "+ Study Lounge",
+    "bedrooms": 3,
+    "area": "1,605 sq.ft",
+    "areaNum": 1605,
+    "extras": "Sit-out + utility",
     "facing": "West Facing",
     "completion": "Under Construction (RERA: P02400008615)",
-    "description": "Contemporary 2.5 BHK residence in Tower 7 close to Club House 2, yoga studio, indoor games, and landscaped walking trails.",
+    "description": "A 3 BHK residence of 1,605 sq.ft in Tower 12, west facing, with sit-out and utility.",
     "benefits": [
       "2 Club Houses (1L+ Sft)",
       "3+ Acre Courtyard",
@@ -477,120 +297,38 @@ export const RESIDENCES = [
       "Library & Indoor Games",
       "RERA P02400008615"
     ],
-    "image": "/images/lg-unit-122-1600.webp",
+    "image": "/plans/unit-1605.webp",
     "gallery": [
       "/images/lg-spa-1600.webp",
       "/images/lg-courtyard-1600.webp",
       "/images/lg-clubhouse-1600.webp"
     ],
-    "pdf": "/docs/6a3527242b53c388e06cbc5c_122apt_compressed.pdf",
-    "diagram": "/svg/6a249dc045841096e87cf578_diagram_block-2.svg",
-    "compass": "-150deg",
+    "plans": [
+      {
+        "label": "Tower 12",
+        "src": "/plans/tower-12.webp"
+      }
+    ],
     "similar": [
-      "111",
-      "112",
-      "113",
-      "121",
-      "123"
+      "1615",
+      "1520",
+      "1495"
     ]
   },
   {
-    "id": "123",
-    "order": 13,
-    "type": "2-5-bhk",
-    "typeLabel": "2.5 BHK Residence",
-    "block": "Tower 8 & 9",
-    "floor": "G+24 (Typical)",
-    "bedrooms": 2.5,
-    "area": "1,590 sq.ft",
-    "areaNum": 1590,
-    "extras": "+ Wide Balcony",
-    "facing": "North Facing",
-    "completion": "Under Construction (RERA: P02400008615)",
-    "description": "Smartly engineered 2.5 BHK home in Towers 8 & 9 blending designer finishes, ample cross-ventilation, and effortless everyday living.",
-    "benefits": [
-      "2 Club Houses (1L+ Sft)",
-      "3+ Acre Courtyard",
-      "Double-Height Lobby",
-      "Swimming & Kid's Pool",
-      "Gym & Yoga Studio",
-      "Badminton & Cricket Net",
-      "Library & Indoor Games",
-      "RERA P02400008615"
-    ],
-    "image": "/images/lg-unit-123-1600.webp",
-    "gallery": [
-      "/images/lg-spa-1600.webp",
-      "/images/lg-courtyard-1600.webp",
-      "/images/lg-clubhouse-1600.webp"
-    ],
-    "pdf": "/docs/6a35272d03a76dcc652d7ada_123apt_compressed.pdf",
-    "diagram": "/svg/6a249dc045841096e87cf578_diagram_block-2.svg",
-    "compass": "-150deg",
-    "similar": [
-      "111",
-      "112",
-      "113",
-      "121",
-      "122"
-    ]
-  },
-  {
-    "id": "124",
-    "order": 14,
-    "type": "2-5-bhk",
-    "typeLabel": "2.5 BHK Residence",
-    "block": "Tower 10",
-    "floor": "G+24 (Typical)",
-    "bedrooms": 2.5,
-    "area": "1,610 sq.ft",
-    "areaNum": 1610,
-    "extras": "+ Dual Balconies",
-    "facing": "East Facing",
-    "completion": "Under Construction (RERA: P02400008615)",
-    "description": "Elevated 2.5 BHK residence in Tower 10 offering unobstructed G+24 views, dedicated utility zone, and serene bedroom suites.",
-    "benefits": [
-      "2 Club Houses (1L+ Sft)",
-      "3+ Acre Courtyard",
-      "Double-Height Lobby",
-      "Swimming & Kid's Pool",
-      "Gym & Yoga Studio",
-      "Badminton & Cricket Net",
-      "Library & Indoor Games",
-      "RERA P02400008615"
-    ],
-    "image": "/images/lg-unit-124-1600.webp",
-    "gallery": [
-      "/images/lg-spa-1600.webp",
-      "/images/lg-courtyard-1600.webp",
-      "/images/lg-clubhouse-1600.webp"
-    ],
-    "pdf": "/docs/6a35273747df3603f9c9677d_124apt_compressed.pdf",
-    "diagram": "/svg/6a249dc045841096e87cf578_diagram_block-2.svg",
-    "compass": "-150deg",
-    "similar": [
-      "111",
-      "112",
-      "113",
-      "121",
-      "122",
-      "123"
-    ]
-  },
-  {
-    "id": "131",
-    "order": 15,
-    "type": "2-5-bhk",
-    "typeLabel": "2.5 BHK Residence",
+    "id": "1615",
+    "order": 8,
+    "type": "3-bhk",
+    "typeLabel": "3 BHK Residence",
     "block": "Tower 11",
     "floor": "G+24 (Typical)",
-    "bedrooms": 2.5,
-    "area": "1,620 sq.ft",
-    "areaNum": 1620,
-    "extras": "+ Study & Balcony",
-    "facing": "North Facing",
+    "bedrooms": 3,
+    "area": "1,615 sq.ft",
+    "areaNum": 1615,
+    "extras": "Balcony + utility",
+    "facing": "West Facing",
     "completion": "Under Construction (RERA: P02400008615)",
-    "description": "Signature 2.5 BHK unit in Tower 11 providing direct lift lobby access, acoustic comfort, and seamless connectivity to ORR.",
+    "description": "A 3 BHK residence of 1,615 sq.ft in Tower 11, west facing, with balcony and utility.",
     "benefits": [
       "2 Club Houses (1L+ Sft)",
       "3+ Acre Courtyard",
@@ -601,38 +339,348 @@ export const RESIDENCES = [
       "Library & Indoor Games",
       "RERA P02400008615"
     ],
-    "image": "/images/lg-unit-131-1600.webp",
+    "image": "/plans/unit-1615.webp",
     "gallery": [
       "/images/lg-spa-1600.webp",
       "/images/lg-courtyard-1600.webp",
       "/images/lg-clubhouse-1600.webp"
     ],
-    "pdf": "/docs/6a3527451e150e5cd7733ff6_131apt_compressed.pdf",
-    "diagram": "/svg/6a249dc07389bd93e6e1fb31_diagram_block-3.svg",
-    "compass": "-135deg",
+    "plans": [
+      {
+        "label": "Tower 11",
+        "src": "/plans/tower-11.webp"
+      }
+    ],
     "similar": [
-      "111",
-      "112",
-      "113",
-      "121",
-      "122",
-      "123"
+      "1605",
+      "1520",
+      "1720"
     ]
   },
   {
-    "id": "132",
+    "id": "1720",
+    "order": 9,
+    "type": "3-bhk",
+    "typeLabel": "3 BHK Residence",
+    "block": "Towers 2, 3, 5 & 6",
+    "floor": "G+24 (Typical)",
+    "bedrooms": 3,
+    "area": "1,720 sq.ft",
+    "areaNum": 1720,
+    "extras": "Sit-out + utility + puja",
+    "facing": "East / West",
+    "completion": "Under Construction (RERA: P02400008615)",
+    "description": "A 3 BHK residence of 1,720 sq.ft in Towers 2, 3, 5 & 6, available east or west facing, with sit-out, utility and puja.",
+    "benefits": [
+      "2 Club Houses (1L+ Sft)",
+      "3+ Acre Courtyard",
+      "Double-Height Lobby",
+      "Swimming & Kid's Pool",
+      "Gym & Yoga Studio",
+      "Badminton & Cricket Net",
+      "Library & Indoor Games",
+      "RERA P02400008615"
+    ],
+    "image": "/plans/unit-1720.webp",
+    "gallery": [
+      "/images/lg-spa-1600.webp",
+      "/images/lg-courtyard-1600.webp",
+      "/images/lg-clubhouse-1600.webp"
+    ],
+    "plans": [
+      {
+        "label": "Tower 2, 3 & 6",
+        "src": "/plans/tower-2-3-6.webp"
+      },
+      {
+        "label": "Tower 5",
+        "src": "/plans/tower-5.webp"
+      }
+    ],
+    "similar": [
+      "1755",
+      "1780",
+      "1615"
+    ]
+  },
+  {
+    "id": "1755",
+    "order": 10,
+    "type": "3-bhk",
+    "typeLabel": "3 BHK Residence",
+    "block": "Tower 11",
+    "floor": "G+24 (Typical)",
+    "bedrooms": 3,
+    "area": "1,755 sq.ft",
+    "areaNum": 1755,
+    "extras": "Sit-out + utility + puja",
+    "facing": "West Facing",
+    "completion": "Under Construction (RERA: P02400008615)",
+    "description": "A 3 BHK residence of 1,755 sq.ft in Tower 11, west facing, with sit-out, utility and puja.",
+    "benefits": [
+      "2 Club Houses (1L+ Sft)",
+      "3+ Acre Courtyard",
+      "Double-Height Lobby",
+      "Swimming & Kid's Pool",
+      "Gym & Yoga Studio",
+      "Badminton & Cricket Net",
+      "Library & Indoor Games",
+      "RERA P02400008615"
+    ],
+    "image": "/plans/unit-1755.webp",
+    "gallery": [
+      "/images/lg-spa-1600.webp",
+      "/images/lg-courtyard-1600.webp",
+      "/images/lg-clubhouse-1600.webp"
+    ],
+    "plans": [
+      {
+        "label": "Tower 11",
+        "src": "/plans/tower-11.webp"
+      }
+    ],
+    "similar": [
+      "1780",
+      "1720",
+      "1825"
+    ]
+  },
+  {
+    "id": "1780",
+    "order": 11,
+    "type": "3-bhk",
+    "typeLabel": "3 BHK Residence",
+    "block": "Towers 2, 3, 5 & 6",
+    "floor": "G+24 (Typical)",
+    "bedrooms": 3,
+    "area": "1,780 sq.ft",
+    "areaNum": 1780,
+    "extras": "Sit-out + utility + puja",
+    "facing": "East / West",
+    "completion": "Under Construction (RERA: P02400008615)",
+    "description": "A 3 BHK residence of 1,780 sq.ft in Towers 2, 3, 5 & 6, available east or west facing, with sit-out, utility and puja.",
+    "benefits": [
+      "2 Club Houses (1L+ Sft)",
+      "3+ Acre Courtyard",
+      "Double-Height Lobby",
+      "Swimming & Kid's Pool",
+      "Gym & Yoga Studio",
+      "Badminton & Cricket Net",
+      "Library & Indoor Games",
+      "RERA P02400008615"
+    ],
+    "image": "/plans/unit-1780.webp",
+    "gallery": [
+      "/images/lg-spa-1600.webp",
+      "/images/lg-courtyard-1600.webp",
+      "/images/lg-clubhouse-1600.webp"
+    ],
+    "plans": [
+      {
+        "label": "Tower 2, 3 & 6",
+        "src": "/plans/tower-2-3-6.webp"
+      },
+      {
+        "label": "Tower 5",
+        "src": "/plans/tower-5.webp"
+      }
+    ],
+    "similar": [
+      "1755",
+      "1825",
+      "1830"
+    ]
+  },
+  {
+    "id": "1825",
+    "order": 12,
+    "type": "3-bhk",
+    "typeLabel": "3 BHK Residence",
+    "block": "Towers 2, 3, 5 & 6",
+    "floor": "G+24 (Typical)",
+    "bedrooms": 3,
+    "area": "1,825 sq.ft",
+    "areaNum": 1825,
+    "extras": "Sit-out + utility",
+    "facing": "East Facing",
+    "completion": "Under Construction (RERA: P02400008615)",
+    "description": "A 3 BHK residence of 1,825 sq.ft in Towers 2, 3, 5 & 6, east facing, with sit-out and utility.",
+    "benefits": [
+      "2 Club Houses (1L+ Sft)",
+      "3+ Acre Courtyard",
+      "Double-Height Lobby",
+      "Swimming & Kid's Pool",
+      "Gym & Yoga Studio",
+      "Badminton & Cricket Net",
+      "Library & Indoor Games",
+      "RERA P02400008615"
+    ],
+    "image": "/plans/unit-1825.webp",
+    "gallery": [
+      "/images/lg-spa-1600.webp",
+      "/images/lg-courtyard-1600.webp",
+      "/images/lg-clubhouse-1600.webp"
+    ],
+    "plans": [
+      {
+        "label": "Tower 2, 3 & 6",
+        "src": "/plans/tower-2-3-6.webp"
+      },
+      {
+        "label": "Tower 5",
+        "src": "/plans/tower-5.webp"
+      }
+    ],
+    "similar": [
+      "1830",
+      "1780",
+      "1755"
+    ]
+  },
+  {
+    "id": "1830",
+    "order": 13,
+    "type": "3-bhk",
+    "typeLabel": "3 BHK Residence",
+    "block": "Towers 2, 3, 5 & 6",
+    "floor": "G+24 (Typical)",
+    "bedrooms": 3,
+    "area": "1,830 sq.ft",
+    "areaNum": 1830,
+    "extras": "Sit-out + utility + puja",
+    "facing": "West Facing",
+    "completion": "Under Construction (RERA: P02400008615)",
+    "description": "A 3 BHK residence of 1,830 sq.ft in Towers 2, 3, 5 & 6, west facing, with sit-out, utility and puja.",
+    "benefits": [
+      "2 Club Houses (1L+ Sft)",
+      "3+ Acre Courtyard",
+      "Double-Height Lobby",
+      "Swimming & Kid's Pool",
+      "Gym & Yoga Studio",
+      "Badminton & Cricket Net",
+      "Library & Indoor Games",
+      "RERA P02400008615"
+    ],
+    "image": "/plans/unit-1830.webp",
+    "gallery": [
+      "/images/lg-spa-1600.webp",
+      "/images/lg-courtyard-1600.webp",
+      "/images/lg-clubhouse-1600.webp"
+    ],
+    "plans": [
+      {
+        "label": "Tower 2, 3 & 6",
+        "src": "/plans/tower-2-3-6.webp"
+      },
+      {
+        "label": "Tower 5",
+        "src": "/plans/tower-5.webp"
+      }
+    ],
+    "similar": [
+      "1825",
+      "1780",
+      "1755"
+    ]
+  },
+  {
+    "id": "1940",
+    "order": 14,
+    "type": "3-bhk",
+    "typeLabel": "3 BHK Residence",
+    "block": "Tower 11",
+    "floor": "G+24 (Typical)",
+    "bedrooms": 3,
+    "area": "1,940 sq.ft",
+    "areaNum": 1940,
+    "extras": "Sit-out + utility + puja",
+    "facing": "North Facing",
+    "completion": "Under Construction (RERA: P02400008615)",
+    "description": "A 3 BHK residence of 1,940 sq.ft in Tower 11, north facing, with sit-out, utility and puja.",
+    "benefits": [
+      "2 Club Houses (1L+ Sft)",
+      "3+ Acre Courtyard",
+      "Double-Height Lobby",
+      "Swimming & Kid's Pool",
+      "Gym & Yoga Studio",
+      "Badminton & Cricket Net",
+      "Library & Indoor Games",
+      "RERA P02400008615"
+    ],
+    "image": "/plans/unit-1940.webp",
+    "gallery": [
+      "/images/lg-spa-1600.webp",
+      "/images/lg-courtyard-1600.webp",
+      "/images/lg-clubhouse-1600.webp"
+    ],
+    "plans": [
+      {
+        "label": "Tower 11",
+        "src": "/plans/tower-11.webp"
+      }
+    ],
+    "similar": [
+      "1955",
+      "2035",
+      "1830"
+    ]
+  },
+  {
+    "id": "1955",
+    "order": 15,
+    "type": "3-bhk",
+    "typeLabel": "3 BHK Residence",
+    "block": "Tower 11",
+    "floor": "G+24 (Typical)",
+    "bedrooms": 3,
+    "area": "1,955 sq.ft",
+    "areaNum": 1955,
+    "extras": "Sit-out + utility + puja",
+    "facing": "West Facing",
+    "completion": "Under Construction (RERA: P02400008615)",
+    "description": "A 3 BHK residence of 1,955 sq.ft in Tower 11, west facing, with sit-out, utility and puja.",
+    "benefits": [
+      "2 Club Houses (1L+ Sft)",
+      "3+ Acre Courtyard",
+      "Double-Height Lobby",
+      "Swimming & Kid's Pool",
+      "Gym & Yoga Studio",
+      "Badminton & Cricket Net",
+      "Library & Indoor Games",
+      "RERA P02400008615"
+    ],
+    "image": "/plans/unit-1955.webp",
+    "gallery": [
+      "/images/lg-spa-1600.webp",
+      "/images/lg-courtyard-1600.webp",
+      "/images/lg-clubhouse-1600.webp"
+    ],
+    "plans": [
+      {
+        "label": "Tower 11",
+        "src": "/plans/tower-11.webp"
+      }
+    ],
+    "similar": [
+      "1940",
+      "2035",
+      "2050"
+    ]
+  },
+  {
+    "id": "2035",
     "order": 16,
     "type": "3-bhk",
     "typeLabel": "3 BHK Residence",
-    "block": "Tower 1 & 4",
-    "floor": "G+24 (Corner)",
+    "block": "Towers 1, 4, 7, 8 & 9",
+    "floor": "G+24 (Typical)",
     "bedrooms": 3,
-    "area": "1,680 sq.ft",
-    "areaNum": 1680,
-    "extras": "Corner Panoramic",
-    "facing": "East Facing",
+    "area": "2,035 sq.ft",
+    "areaNum": 2035,
+    "extras": "Sit-out + utility + puja",
+    "facing": "West Facing",
     "completion": "Under Construction (RERA: P02400008615)",
-    "description": "Grand 3 BHK corner residence in Towers 1 & 4 featuring expansive living-dining quarters, three tranquil bedrooms, and skyline views.",
+    "description": "A 3 BHK residence of 2,035 sq.ft in Towers 1, 4, 7, 8 & 9, west facing, with sit-out, utility and puja.",
     "benefits": [
       "2 Club Houses (1L+ Sft)",
       "3+ Acre Courtyard",
@@ -643,38 +691,46 @@ export const RESIDENCES = [
       "Library & Indoor Games",
       "RERA P02400008615"
     ],
-    "image": "/images/lg-unit-132-1600.webp",
+    "image": "/plans/unit-2035.webp",
     "gallery": [
       "/images/lg-spa-1600.webp",
       "/images/lg-courtyard-1600.webp",
       "/images/lg-clubhouse-1600.webp"
     ],
-    "pdf": "/docs/6a352750ca34a7520d5f0f6b_132apt_compressed.pdf",
-    "diagram": "/svg/6a249dc07389bd93e6e1fb31_diagram_block-3.svg",
-    "compass": "-135deg",
+    "plans": [
+      {
+        "label": "Tower 1 & 4",
+        "src": "/plans/tower-1-4.webp"
+      },
+      {
+        "label": "Tower 7",
+        "src": "/plans/tower-7.webp"
+      },
+      {
+        "label": "Tower 8 & 9",
+        "src": "/plans/tower-8-9.webp"
+      }
+    ],
     "similar": [
-      "111",
-      "112",
-      "113",
-      "121",
-      "122",
-      "123"
+      "2050",
+      "2105",
+      "1955"
     ]
   },
   {
-    "id": "133",
+    "id": "2050",
     "order": 17,
     "type": "3-bhk",
     "typeLabel": "3 BHK Residence",
-    "block": "Tower 2, 3 & 6",
+    "block": "Towers 1, 4, 7, 8, 9 & 10",
     "floor": "G+24 (Typical)",
     "bedrooms": 3,
-    "area": "1,740 sq.ft",
-    "areaNum": 1740,
-    "extras": "2 Deep Balconies",
-    "facing": "North / East",
+    "area": "2,050 sq.ft",
+    "areaNum": 2050,
+    "extras": "Sit-out + utility + puja",
+    "facing": "East / West",
     "completion": "Under Construction (RERA: P02400008615)",
-    "description": "Refined 3 BHK family home across Towers 2, 3 & 6 overlooking the 3+ acre central courtyard and landscaped water bodies.",
+    "description": "A 3 BHK residence of 2,050 sq.ft in Towers 1, 4, 7, 8, 9 & 10, available east or west facing, with sit-out, utility and puja.",
     "benefits": [
       "2 Club Houses (1L+ Sft)",
       "3+ Acre Courtyard",
@@ -685,38 +741,50 @@ export const RESIDENCES = [
       "Library & Indoor Games",
       "RERA P02400008615"
     ],
-    "image": "/images/lg-unit-133-1600.webp",
+    "image": "/plans/unit-2050.webp",
     "gallery": [
       "/images/lg-spa-1600.webp",
       "/images/lg-courtyard-1600.webp",
       "/images/lg-clubhouse-1600.webp"
     ],
-    "pdf": "/docs/6a3527591ee879a1b118fe94_133apt_compressed.pdf",
-    "diagram": "/svg/6a249dc07389bd93e6e1fb31_diagram_block-3.svg",
-    "compass": "-135deg",
+    "plans": [
+      {
+        "label": "Tower 1 & 4",
+        "src": "/plans/tower-1-4.webp"
+      },
+      {
+        "label": "Tower 7",
+        "src": "/plans/tower-7.webp"
+      },
+      {
+        "label": "Tower 8 & 9",
+        "src": "/plans/tower-8-9.webp"
+      },
+      {
+        "label": "Tower 10",
+        "src": "/plans/tower-10.webp"
+      }
+    ],
     "similar": [
-      "111",
-      "112",
-      "113",
-      "121",
-      "122",
-      "123"
+      "2035",
+      "2105",
+      "1955"
     ]
   },
   {
-    "id": "134",
+    "id": "2105",
     "order": 18,
     "type": "3-bhk",
     "typeLabel": "3 BHK Residence",
-    "block": "Tower 5",
-    "floor": "G+24 (Corner)",
+    "block": "Towers 1, 4, 7, 8, 9 & 10",
+    "floor": "G+24 (Typical)",
     "bedrooms": 3,
-    "area": "1,795 sq.ft",
-    "areaNum": 1795,
-    "extras": "Central Courtyard",
-    "facing": "East Facing",
+    "area": "2,105 sq.ft",
+    "areaNum": 2105,
+    "extras": "Sit-out + utility + puja",
+    "facing": "West Facing",
     "completion": "Under Construction (RERA: P02400008615)",
-    "description": "Statement 3 BHK residence in Tower 5 with designer detailing, spacious kitchen with utility, and grand double-height lobby access.",
+    "description": "A 3 BHK residence of 2,105 sq.ft in Towers 1, 4, 7, 8, 9 & 10, west facing, with sit-out, utility and puja.",
     "benefits": [
       "2 Club Houses (1L+ Sft)",
       "3+ Acre Courtyard",
@@ -727,164 +795,50 @@ export const RESIDENCES = [
       "Library & Indoor Games",
       "RERA P02400008615"
     ],
-    "image": "/images/lg-unit-134-1600.webp",
+    "image": "/plans/unit-2105.webp",
     "gallery": [
       "/images/lg-spa-1600.webp",
       "/images/lg-courtyard-1600.webp",
       "/images/lg-clubhouse-1600.webp"
     ],
-    "pdf": "/docs/6a352764117b91ff138147c8_134apt_compressed.pdf",
-    "diagram": "/svg/6a249dc07389bd93e6e1fb31_diagram_block-3.svg",
-    "compass": "-135deg",
+    "plans": [
+      {
+        "label": "Tower 1 & 4",
+        "src": "/plans/tower-1-4.webp"
+      },
+      {
+        "label": "Tower 7",
+        "src": "/plans/tower-7.webp"
+      },
+      {
+        "label": "Tower 8 & 9",
+        "src": "/plans/tower-8-9.webp"
+      },
+      {
+        "label": "Tower 10",
+        "src": "/plans/tower-10.webp"
+      }
+    ],
     "similar": [
-      "111",
-      "112",
-      "113",
-      "121",
-      "122",
-      "123"
+      "2050",
+      "2035",
+      "2215"
     ]
   },
   {
-    "id": "211",
+    "id": "2215",
     "order": 19,
     "type": "3-bhk",
     "typeLabel": "3 BHK Residence",
-    "block": "Tower 7",
-    "floor": "G+24 (Sky Deck)",
-    "bedrooms": 3,
-    "area": "1,850 sq.ft",
-    "areaNum": 1850,
-    "extras": "Skyline Sit-out",
-    "facing": "North Facing",
-    "completion": "Under Construction (RERA: P02400008615)",
-    "description": "Elevated 3 BHK residence in Tower 7 combining generous room proportions, opulent bath suites, and proximity to both clubhouses.",
-    "benefits": [
-      "2 Club Houses (1L+ Sft)",
-      "3+ Acre Courtyard",
-      "Double-Height Lobby",
-      "Swimming & Kid's Pool",
-      "Gym & Yoga Studio",
-      "Badminton & Cricket Net",
-      "Library & Indoor Games",
-      "RERA P02400008615"
-    ],
-    "image": "/images/lg-unit-211-1600.webp",
-    "gallery": [
-      "/images/lg-spa-1600.webp",
-      "/images/lg-courtyard-1600.webp",
-      "/images/lg-clubhouse-1600.webp"
-    ],
-    "pdf": "/docs/6a35276ec039057ad73f16f2_211apt_compressed.pdf",
-    "diagram": "/svg/6a249dc092c518a59f92b1f1_diagram_block-1.svg",
-    "compass": "-165deg",
-    "similar": [
-      "111",
-      "112",
-      "113",
-      "121",
-      "122",
-      "123"
-    ]
-  },
-  {
-    "id": "212",
-    "order": 20,
-    "type": "3-bhk",
-    "typeLabel": "3 BHK Residence",
-    "block": "Tower 8 & 9",
-    "floor": "G+24 (Corner)",
-    "bedrooms": 3,
-    "area": "1,910 sq.ft",
-    "areaNum": 1910,
-    "extras": "Double Balcony",
-    "facing": "East Facing",
-    "completion": "Under Construction (RERA: P02400008615)",
-    "description": "Expansive 3 BHK corner floor plan in Towers 8 & 9 crafted for multi-generational comfort and effortless entertaining.",
-    "benefits": [
-      "2 Club Houses (1L+ Sft)",
-      "3+ Acre Courtyard",
-      "Double-Height Lobby",
-      "Swimming & Kid's Pool",
-      "Gym & Yoga Studio",
-      "Badminton & Cricket Net",
-      "Library & Indoor Games",
-      "RERA P02400008615"
-    ],
-    "image": "/images/lg-unit-212-1600.webp",
-    "gallery": [
-      "/images/lg-spa-1600.webp",
-      "/images/lg-courtyard-1600.webp",
-      "/images/lg-clubhouse-1600.webp"
-    ],
-    "pdf": "/docs/6a352777629fe0b582617cfd_212apt_compressed.pdf",
-    "diagram": "/svg/6a249dc092c518a59f92b1f1_diagram_block-1.svg",
-    "compass": "-165deg",
-    "similar": [
-      "111",
-      "112",
-      "113",
-      "121",
-      "122",
-      "123"
-    ]
-  },
-  {
-    "id": "213",
-    "order": 21,
-    "type": "3-bhk",
-    "typeLabel": "3 BHK Residence",
-    "block": "Tower 10",
+    "block": "Towers 1, 4, 7, 8, 9 & 10",
     "floor": "G+24 (Typical)",
     "bedrooms": 3,
-    "area": "1,960 sq.ft",
-    "areaNum": 1960,
-    "extras": "Private Sit-out",
-    "facing": "North / West",
-    "completion": "Under Construction (RERA: P02400008615)",
-    "description": "Boutique 3 BHK residence in Tower 10 offering serene privacy, high ceilings, and quick access to Gachibowli and Financial District.",
-    "benefits": [
-      "2 Club Houses (1L+ Sft)",
-      "3+ Acre Courtyard",
-      "Double-Height Lobby",
-      "Swimming & Kid's Pool",
-      "Gym & Yoga Studio",
-      "Badminton & Cricket Net",
-      "Library & Indoor Games",
-      "RERA P02400008615"
-    ],
-    "image": "/images/lg-unit-213-1600.webp",
-    "gallery": [
-      "/images/lg-spa-1600.webp",
-      "/images/lg-courtyard-1600.webp",
-      "/images/lg-clubhouse-1600.webp"
-    ],
-    "pdf": "/docs/6a352780090fb3eb90d8d9cd_213apt_compressed.pdf",
-    "diagram": "/svg/6a249dc092c518a59f92b1f1_diagram_block-1.svg",
-    "compass": "-165deg",
-    "similar": [
-      "111",
-      "112",
-      "113",
-      "121",
-      "122",
-      "123"
-    ]
-  },
-  {
-    "id": "221",
-    "order": 22,
-    "type": "3-bhk",
-    "typeLabel": "3 BHK Residence",
-    "block": "Tower 11",
-    "floor": "G+24 (Corner)",
-    "bedrooms": 3,
-    "area": "2,020 sq.ft",
-    "areaNum": 2020,
-    "extras": "3-Side Open View",
+    "area": "2,215 sq.ft",
+    "areaNum": 2215,
+    "extras": "Two sit-outs + utility + puja",
     "facing": "East Facing",
     "completion": "Under Construction (RERA: P02400008615)",
-    "description": "Opulent 3 BHK corner suite in Tower 11 featuring sweeping Manikonda views, wide sit-out balconies, and 100+ clubhouse privileges.",
+    "description": "A 3 BHK residence of 2,215 sq.ft in Towers 1, 4, 7, 8, 9 & 10, east facing, with two sit-outs, utility and puja.",
     "benefits": [
       "2 Club Houses (1L+ Sft)",
       "3+ Acre Courtyard",
@@ -895,150 +849,38 @@ export const RESIDENCES = [
       "Library & Indoor Games",
       "RERA P02400008615"
     ],
-    "image": "/images/lg-unit-221-1600.webp",
+    "image": "/plans/unit-2215.webp",
     "gallery": [
       "/images/lg-spa-1600.webp",
       "/images/lg-courtyard-1600.webp",
       "/images/lg-clubhouse-1600.webp"
     ],
-    "pdf": "/docs/6a3527911d9e1e570f45ba6a_221apt_compressed.pdf",
-    "diagram": "/svg/6a249dc045841096e87cf578_diagram_block-2.svg",
-    "compass": "-150deg",
+    "plans": [
+      {
+        "label": "Tower 1 & 4",
+        "src": "/plans/tower-1-4.webp"
+      },
+      {
+        "label": "Tower 7",
+        "src": "/plans/tower-7.webp"
+      },
+      {
+        "label": "Tower 8 & 9",
+        "src": "/plans/tower-8-9.webp"
+      },
+      {
+        "label": "Tower 10",
+        "src": "/plans/tower-10.webp"
+      }
+    ],
     "similar": [
-      "111",
-      "112",
-      "113",
-      "121",
-      "122",
-      "123"
-    ]
-  },
-  {
-    "id": "222",
-    "order": 23,
-    "type": "3-bhk",
-    "typeLabel": "3 BHK Residence",
-    "block": "Tower 12",
-    "floor": "G+24 (Sky Deck)",
-    "bedrooms": 3,
-    "area": "2,080 sq.ft",
-    "areaNum": 2080,
-    "extras": "Walk-in Wardrobe",
-    "facing": "North Facing",
-    "completion": "Under Construction (RERA: P02400008615)",
-    "description": "Ultra-spacious 3 BHK residence in Tower 12 with designer interiors, gourmet kitchen layout, and serene courtyard views.",
-    "benefits": [
-      "2 Club Houses (1L+ Sft)",
-      "3+ Acre Courtyard",
-      "Double-Height Lobby",
-      "Swimming & Kid's Pool",
-      "Gym & Yoga Studio",
-      "Badminton & Cricket Net",
-      "Library & Indoor Games",
-      "RERA P02400008615"
-    ],
-    "image": "/images/lg-unit-222-1600.webp",
-    "gallery": [
-      "/images/lg-spa-1600.webp",
-      "/images/lg-courtyard-1600.webp",
-      "/images/lg-clubhouse-1600.webp"
-    ],
-    "pdf": "/docs/6a35279a36fe5f1750729773_222apt_compressed.pdf",
-    "diagram": "/svg/6a249dc045841096e87cf578_diagram_block-2.svg",
-    "compass": "-150deg",
-    "similar": [
-      "111",
-      "112",
-      "113",
-      "121",
-      "122",
-      "123"
-    ]
-  },
-  {
-    "id": "223",
-    "order": 24,
-    "type": "3-bhk",
-    "typeLabel": "3 BHK Residence",
-    "block": "Tower 1 & 4",
-    "floor": "G+24 (Pent-Level)",
-    "bedrooms": 3,
-    "area": "2,120 sq.ft",
-    "areaNum": 2120,
-    "extras": "Grand Wrap Balcony",
-    "facing": "East Facing",
-    "completion": "Under Construction (RERA: P02400008615)",
-    "description": "Upper-level 3 BHK residence in Towers 1 & 4 designed for luxury at the top, complete with panoramic views and bespoke finishes.",
-    "benefits": [
-      "2 Club Houses (1L+ Sft)",
-      "3+ Acre Courtyard",
-      "Double-Height Lobby",
-      "Swimming & Kid's Pool",
-      "Gym & Yoga Studio",
-      "Badminton & Cricket Net",
-      "Library & Indoor Games",
-      "RERA P02400008615"
-    ],
-    "image": "/images/lg-unit-223-1600.webp",
-    "gallery": [
-      "/images/lg-spa-1600.webp",
-      "/images/lg-courtyard-1600.webp",
-      "/images/lg-clubhouse-1600.webp"
-    ],
-    "pdf": "/docs/6a3527a37f19ea8c03013f56_223apt_compressed.pdf",
-    "diagram": "/svg/6a249dc045841096e87cf578_diagram_block-2.svg",
-    "compass": "-150deg",
-    "similar": [
-      "111",
-      "112",
-      "113",
-      "121",
-      "122",
-      "123"
-    ]
-  },
-  {
-    "id": "224",
-    "order": 25,
-    "type": "3-bhk",
-    "typeLabel": "3 BHK Residence",
-    "block": "Tower 12",
-    "floor": "G+24 (Corner)",
-    "bedrooms": 3,
-    "area": "2,150 sq.ft",
-    "areaNum": 2150,
-    "extras": "Signature Sky Suite",
-    "facing": "North / East",
-    "completion": "Under Construction (RERA: P02400008615)",
-    "description": "Flagship 3 BHK corner residence in Tower 12 delivering Ananda Homes' finest proportions across an 18.1-acre Manikonda address.",
-    "benefits": [
-      "2 Club Houses (1L+ Sft)",
-      "3+ Acre Courtyard",
-      "Double-Height Lobby",
-      "Swimming & Kid's Pool",
-      "Gym & Yoga Studio",
-      "Badminton & Cricket Net",
-      "Library & Indoor Games",
-      "RERA P02400008615"
-    ],
-    "image": "/images/lg-unit-224-1600.webp",
-    "gallery": [
-      "/images/lg-spa-1600.webp",
-      "/images/lg-courtyard-1600.webp",
-      "/images/lg-clubhouse-1600.webp"
-    ],
-    "pdf": "/docs/6a3527ac30f3515af9949669_224apt_compressed.pdf",
-    "diagram": "/svg/6a249dc045841096e87cf578_diagram_block-2.svg",
-    "compass": "-150deg",
-    "similar": [
-      "111",
-      "112",
-      "113",
-      "121",
-      "122",
-      "123"
+      "2105",
+      "2050",
+      "2035"
     ]
   }
 ];
+
+export const MASTER_PLAN = "/plans/master-plan.webp";
 
 export const findResidence = (id) => RESIDENCES.find((r) => r.id === id);

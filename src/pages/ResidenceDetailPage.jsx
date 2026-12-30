@@ -1,6 +1,6 @@
 import { useParams, Navigate } from "react-router-dom";
 import { motion } from "motion/react";
-import { findResidence, RESIDENCES } from "../data/residences";
+import { findResidence, MASTER_PLAN, RESIDENCES } from "../data/residences";
 import { RERA_NO } from "../data/site";
 import PageShell from "../components/page/PageShell";
 import PageIntro from "../components/inner/PageIntro";
@@ -22,7 +22,7 @@ export default function ResidenceDetailPage() {
     ["Type", r.typeLabel],
     ["Tower", r.block],
     ["Floors", r.floor],
-    ["Interior area", r.area],
+    ["Saleable area", r.area],
     ["Bedrooms", String(r.bedrooms)],
     ["Also", r.extras],
     ["Facing", r.facing],
@@ -35,8 +35,8 @@ export default function ResidenceDetailPage() {
     <PageShell>
       <PageIntro
         label={`${r.typeLabel} · ${r.block}`}
-        title={`Residence ${r.id}`}
-        script={r.area}
+        title={r.area}
+        script={r.typeLabel}
         image={r.gallery[0] || IMAGES.towers}
         imageAlt={`The Legacey, ${r.typeLabel}`}
         chips={[r.facing, r.floor, `RERA ${RERA_NO}`]}
@@ -52,14 +52,14 @@ export default function ResidenceDetailPage() {
                 <span>Submit a request</span>
                 <span className="ip-submit-arrow" aria-hidden="true">→</span>
               </a>
-              <a className="ip-link-btn" href={r.pdf} target="_blank" rel="noopener">
-                Download floor plan (PDF) ↗
+              <a className="ip-link-btn" href={r.plans[0].src} target="_blank" rel="noopener">
+                Open the full floor plan ↗
               </a>
             </div>
           </div>
           <div className="pd-overview-media">
-            <a href={r.pdf} target="_blank" rel="noopener" className="rs-plan" aria-label="Open the floor plan PDF">
-              <img src={r.image} srcSet={`${r.image.replace("-1600", "-800")} 800w, ${r.image} 1600w`} sizes="(min-width: 900px) 45vw, 92vw" alt={`Floor plan of residence ${r.id}`} />
+            <a href={r.image} target="_blank" rel="noopener" className="rs-plan rs-plan-unit" aria-label="Open this floor plan">
+              <img src={r.image} alt={`Floor plan of the ${r.area} ${r.typeLabel}`} />
             </a>
           </div>
         </div>
@@ -76,6 +76,20 @@ export default function ResidenceDetailPage() {
               </Reveal>
             ))}
           </dl>
+        </div>
+      </section>
+
+      <section className="ip-section pd-section rs-typical">
+        <div className="ip-wrap">
+          <SectionHeading label="Floor plans" title="Typical floor" className="pd-heading" />
+          {r.plans.map((p) => (
+            <figure key={p.src} className="rs-typical-plan">
+              <figcaption className="ip-label">{p.label}</figcaption>
+              <a href={p.src} target="_blank" rel="noopener" className="rs-plan" aria-label={`Open the ${p.label} floor plan`}>
+                <img src={p.src} alt={`Typical floor plan, ${p.label}`} loading="lazy" width="1600" height="900" />
+              </a>
+            </figure>
+          ))}
         </div>
       </section>
 
@@ -98,13 +112,10 @@ export default function ResidenceDetailPage() {
             </ul>
           </div>
           <div className="rs-diagram">
-            <p className="ip-label">Tower location &amp; orientation</p>
-            <div className="rs-diagram-box">
-              <img src={r.diagram} alt={`Site block diagram highlighting ${r.block}`} loading="lazy" />
-              <span className="rs-compass" style={{ transform: `rotate(${r.compass})` }} aria-label="North">
-                N
-              </span>
-            </div>
+            <p className="ip-label">Master plan · {r.block}</p>
+            <a href={MASTER_PLAN} target="_blank" rel="noopener" className="rs-diagram-box" aria-label="Open the master plan">
+              <img src={MASTER_PLAN} alt="Master plan of The Legacey showing Towers 1 to 12 and both clubhouses" loading="lazy" width="1600" height="1197" />
+            </a>
           </div>
         </div>
         <div className="ip-amenity-ticker">
@@ -131,8 +142,7 @@ export default function ResidenceDetailPage() {
               <TiltCard key={s.id} delay={i * 0.1}>
                 <a href={`/residences/${s.id}`} className="rs-card">
                   <span className="rs-card-media">
-                    <img src={s.image} alt={`Floor plan of residence ${s.id}`} loading="lazy" />
-                    <span className="rs-card-id">{s.id}</span>
+                    <img src={s.image} alt={`Floor plan of the ${s.area} ${s.typeLabel}`} loading="lazy" />
                   </span>
                   <span className="rs-card-body">
                     <span className="ip-label">{s.typeLabel}</span>
@@ -149,7 +159,7 @@ export default function ResidenceDetailPage() {
           </div>
           <p className="rs-next">
             <a className="ip-link-btn" href={`/residences/${next.id}`}>
-              Next residence · {next.id} →
+              Next size · {next.area} →
             </a>{" "}
             <a className="ip-link-btn" href="/residences">
               All residences

@@ -344,3 +344,7 @@ html[data-bloom] .ab-nav-actions a, html[data-bloom] .ab-nav-actions button { ba
 html[data-bloom] .ab-progress { opacity: 0; }
 /* Amenities on phones and tablets: the script's swash no longer hangs out past the heading */
 @media (max-width: 899px) { .ph-script { padding-left: 1.2em; } }
+
+/* Residences: the unit drawing is a cut from the tower plan, so it is not stretched far past its own size */
+.rs-plan-unit img { max-width: 30rem; margin-inline: auto; }
+.rs-typical-plan { margin: 2rem 0 0; display: flex; flex-direction: column; gap: 0.75rem; }
