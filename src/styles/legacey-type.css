@@ -289,23 +289,44 @@ html[data-bloom] .ab-nav-actions a, html[data-bloom] .ab-nav-actions button { ba
 }
 
 /* ===== Client feedback: hero high on every width, byline centred, full tower elevation ===== */
-/* abinandana.css pushes the title much lower with !important, so this has to use it too */
-.hero-content { padding-top: clamp(6.25rem, 11svh, 7rem) !important; }
-/* a smaller title, so it and the logo sit in the sky above the towers */
-#hero .hero-content h1 { font-size: min(22vw, 10svh) !important; }
-@media (min-width: 640px) {
-  #hero .hero-content h1 { width: max-content !important; white-space: nowrap; font-size: min(13vw, 13.5svh) !important; }
+/* Title and logo fill the sky between the header and the buildings, as big as fits.
+   The tower under the logo starts 49% down the 1600x1067 render, which covers a box 110svh tall. */
+.hero-content {
+  --pos-y: 0.5;
+  --drawn: max(110svh, 66.69vw);
+  --towers: calc((110svh - var(--drawn)) * var(--pos-y) + var(--drawn) * 0.49);
+  --top: clamp(5.75rem, 12svh, 7.5rem);
+  --room: calc(var(--towers) - var(--top) - 1.5svh);
+  /* phones: the title is on two lines */
+  --lines: 1.8;
+  --fs: min(21.5vw, (var(--room) - 4.5rem) / 1.8);
+  /* the logo file is only 176x144, so it is not stretched without limit */
+  --cap: min(11rem, 40vw);
+  --logo: max(3.5rem, min(var(--cap), var(--room) - var(--fs) * var(--lines) - 0.5rem));
+  /* abinandana.css sets this with !important; any spare height goes above, so the logo stays just over the towers */
+  padding-top: max(var(--top), var(--towers) - 1.5svh - var(--fs) * var(--lines) - 0.5rem - var(--logo)) !important;
 }
-/* very wide, short windows crop the sky away: keep more of the top of the picture */
+#hero .hero-content h1 { font-size: var(--fs) !important; }
+@media (min-width: 640px) {
+  .hero-content { --lines: 0.9; --fs: min(13.5vw, var(--room) * 0.55); --cap: 14rem; }
+  #hero .hero-content h1 { width: max-content !important; white-space: nowrap; }
+}
+/* laptop widths: leave room for "Manikonda" and "Hyderabad" either side */
+@media (min-width: 1024px) {
+  .hero-content { --fs: min(10.5vw, var(--room) * 0.55); --cap: min(15rem, max(11rem, 12vw)); }
+  /* level with the top of the logo, clear of the tall towers at the sides */
+  #hero .hero-content .hero-side { padding-bottom: calc(var(--logo) * 0.8) !important; }
+}
+@media (min-aspect-ratio: 2/1) { .hero-content { --pos-y: 0.25; } }
+/* very wide, short windows crop the sky away: keep more of the top of the picture (--pos-y above matches) */
 @media (min-aspect-ratio: 2/1) { #hero img.object-cover { object-position: 50% 25% !important; } }
 /* the script font's swash hangs left of its box: nudge so the visible letters sit centred */
 .hero-byline { position: relative; left: 0.34em; }
 /* Ananda Homes logo (only rendered once the file has been added) */
-.hero-logo { display: block; width: auto; height: auto; max-height: clamp(3.75rem, 12svh, 7.5rem); max-width: min(62vw, 20rem); margin-top: 0.6rem;
-  /* soft dark halo so the small white lettering reads over the lit towers */
-  filter: drop-shadow(0 1px 2px rgba(6, 14, 34, 0.95)) drop-shadow(0 0 16px rgba(6, 14, 34, 0.85)); }
+.hero-logo { display: block; width: auto; height: auto; }
+#hero .hero-content .hero-logo { height: var(--logo); margin-top: 0.5rem; }
+/* no glow or shadow filter on the logo: its wipe-in clip-path cuts a filter off at the image edges, which shows as a square */
 .hero-splash .hero-logo { max-height: 3.5rem; margin-top: 0.5rem; }
-@media (max-width: 639px) { .hero-content .hero-logo { max-height: 9svh; } }
 /* About: the elevation at its own 3:2 shape, nothing cropped, and as big as still fits on one screen */
 .about-photo-wrap { max-width: min(94vw, 76rem, 140svh) !important; }
 .about-photo-wrap .about-photo { aspect-ratio: 3 / 2 !important; }

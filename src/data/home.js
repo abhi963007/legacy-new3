@@ -32,8 +32,8 @@ export const ABOUT = {
   ],
   items: [
     {
-      imageSrc: `/images/lg-towers-1600.webp`,
-      imageAlt: `Tower elevation of The Legacey: the G+24 towers and the clubhouse`,
+      imageSrc: `/images/lg-aerial-1536.webp`,
+      imageAlt: `Aerial view of The Legacey: the G+24 towers and clubhouses with Hyderabad beyond`,
     },
   ],
 };
