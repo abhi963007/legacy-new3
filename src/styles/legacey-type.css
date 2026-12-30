@@ -327,9 +327,9 @@ html[data-bloom] .ab-nav-actions a, html[data-bloom] .ab-nav-actions button { ba
 #hero .hero-content .hero-logo { height: var(--logo); margin-top: 0.5rem; }
 /* no glow or shadow filter on the logo: its wipe-in clip-path cuts a filter off at the image edges, which shows as a square */
 .hero-splash .hero-logo { max-height: 3.5rem; margin-top: 0.5rem; }
-/* About: the elevation at its own 3:2 shape, nothing cropped, and as big as still fits on one screen */
+/* About: the aerial render at its own 16:9 shape, nothing cropped, and as big as still fits on one screen */
 .about-photo-wrap { max-width: min(94vw, 76rem, 140svh) !important; }
-.about-photo-wrap .about-photo { aspect-ratio: 3 / 2 !important; }
+.about-photo-wrap .about-photo { aspect-ratio: 16 / 9 !important; }
 
 /* Header: the button reads "Enquire now" on phones and tablets too, not "ENQ" */
 @media (max-width: 1023px) {

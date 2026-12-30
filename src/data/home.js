@@ -32,7 +32,7 @@ export const ABOUT = {
   ],
   items: [
     {
-      imageSrc: `/images/lg-aerial-1536.webp`,
+      imageSrc: `/images/lg-aerial-city-1600.webp`,
       imageAlt: `Aerial view of The Legacey: the G+24 towers and clubhouses with Hyderabad beyond`,
     },
   ],
@@ -217,11 +217,6 @@ export const PROMISE_GALLERY = {
       title: `Entrance`,
       imageSrc: `/images/lg-entrance-night-1600.webp`,
       imageAlt: `The lit entrance gate of The Legacey in the evening`,
-    },
-    {
-      title: `From above`,
-      imageSrc: `/images/lg-aerial-city-1600.webp`,
-      imageAlt: `Aerial view of The Legacey with Hyderabad around it`,
     },
     {
       title: `The clubhouse`,
