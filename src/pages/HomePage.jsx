@@ -4,6 +4,7 @@ import SiteFooter from "../components/layout/SiteFooter";
 import HeroArchPoster from "../components/sections/HeroArchPoster";
 import AboutArchCurve from "../components/sections/AboutArchCurve";
 import MissionVisionFlip from "../components/sections/MissionVisionFlip";
+import VerandaFeature from "../components/sections/VerandaFeature";
 import ServicesShowcase from "../components/sections/ServicesShowcase";
 import LocationCompact from "../components/sections/LocationCompact";
 import ProjectsHScroll from "../components/sections/ProjectsHScroll";
@@ -14,6 +15,7 @@ import {
   HERO,
   ABOUT,
   MISSION_VISION,
+  VERANDA,
   SERVICES,
   LOCATION,
   AMENITIES,
@@ -40,6 +42,9 @@ export default function HomePage() {
       </div>
       <div id="why" data-section="testimonial">
         <MissionVisionFlip {...MISSION_VISION} />
+      </div>
+      <div id="veranda" data-section="veranda">
+        <VerandaFeature {...VERANDA} />
       </div>
       <div id="residences" data-section="statement">
         <ServicesShowcase {...SERVICES} />

@@ -12,6 +12,10 @@ export default function LocationCompact({ reach, mapUrl }) {
   const [reachIdx, setReachIdx] = useState(0);
   const [reachHold, setReachHold] = useState(false);
   const reachImages = (reach && (reach.images || [reach.imageSrc])) || [];
+  // fetch every photo up front, so the arch is never empty while the next one downloads
+  useEffect(() => {
+    reachImages.forEach((src) => { new Image().src = src; });
+  }, []);
   useEffect(() => {
     if (reduce || reachHold || reachImages.length < 2) return;
     const id = setInterval(() => setReachIdx((n) => (n + 1) % reachImages.length), 3800);

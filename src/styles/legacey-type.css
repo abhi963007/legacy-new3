@@ -348,3 +348,16 @@ html[data-bloom] .ab-progress { opacity: 0; }
 /* Residences: the unit drawing is a cut from the tower plan, so it is not stretched far past its own size */
 .rs-plan-unit img { max-width: 30rem; margin-inline: auto; }
 .rs-typical-plan { margin: 2rem 0 0; display: flex; flex-direction: column; gap: 0.75rem; }
+
+/* Veranda: picture and copy side by side, stacked on phones */
+.vr-section { position: relative; z-index: 10; background: #f3e6d6; color: var(--foreground); padding: var(--section-space) 0; overflow-x: clip; }
+.vr-wrap { width: var(--container); margin: 0 auto; display: grid; gap: clamp(2rem, 5vw, 5rem); align-items: center; }
+.vr-media { margin: 0; aspect-ratio: 4 / 3; border-radius: 1.75rem; overflow: hidden; box-shadow: 0 30px 60px -30px rgba(36, 16, 13, 0.45); }
+.vr-media img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.vr-text { display: flex; flex-direction: column; align-items: flex-start; gap: 1.25rem; }
+.vr-title { margin: 0; text-align: left; }
+.vr-copy { margin: 0; font-size: var(--text-body-lg); line-height: 1.6; color: var(--muted-foreground); }
+.vr-points { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.6rem; }
+.vr-points li { border: 1px solid rgba(36, 16, 13, 0.18); border-radius: 999px; padding: 0.6rem 1rem; font-size: var(--text-label); text-transform: uppercase; letter-spacing: 0.14em; }
+@media (min-width: 900px) { .vr-wrap { grid-template-columns: 1.15fr 1fr; } }
+@media (min-width: 1024px) { .vr-wrap { padding-left: clamp(2rem, 4vw, 4rem); } }
