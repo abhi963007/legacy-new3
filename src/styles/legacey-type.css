@@ -356,17 +356,19 @@ html[data-bloom] .ab-progress { opacity: 0; }
 .rs-typical-plan { margin: 2rem 0 0; display: flex; flex-direction: column; gap: 0.75rem; }
 
 /* Veranda: picture and copy side by side, stacked on phones */
-.vr-section { position: relative; z-index: 10; background: #f3e6d6; color: var(--foreground); padding: var(--section-space) 0; overflow-x: clip; }
-.vr-wrap { width: var(--container); margin: 0 auto; display: grid; gap: clamp(2rem, 5vw, 5rem); align-items: center; }
-.vr-media { margin: 0; aspect-ratio: 4 / 3; border-radius: 1.75rem; overflow: hidden; box-shadow: 0 30px 60px -30px rgba(36, 16, 13, 0.45); }
-.vr-media img { width: 100%; height: 100%; object-fit: cover; display: block; }
-.vr-text { display: flex; flex-direction: column; align-items: flex-start; gap: 1.25rem; }
-.vr-title { margin: 0; text-align: left; }
-.vr-copy { margin: 0; font-size: var(--text-body-lg); line-height: 1.6; color: var(--muted-foreground); }
-.vr-points { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.6rem; }
-.vr-points li { border: 1px solid rgba(36, 16, 13, 0.18); border-radius: 999px; padding: 0.6rem 1rem; font-size: var(--text-label); text-transform: uppercase; letter-spacing: 0.14em; }
-@media (min-width: 900px) { .vr-wrap { grid-template-columns: 1.15fr 1fr; } }
-@media (min-width: 1024px) { .vr-wrap { padding-left: clamp(2rem, 4vw, 4rem); } }
+.vr-section { position: relative; z-index: 10; background: #fffaf4; color: var(--foreground); padding-top: var(--section-space); overflow-x: clip; }
+.vr-head { width: var(--container); margin: 0 auto clamp(1.75rem, 4vw, 3.25rem); display: grid; gap: 1.25rem; align-items: end; }
+.vr-title { margin: 0; font-family: var(--font-heading); font-weight: 500; font-size: clamp(2.25rem, 4.6vw, 4.5rem); line-height: 1.05; text-align: left; }
+.vr-mask { display: inline-block; overflow: hidden; vertical-align: bottom; padding: 0 0.08em 0.08em 0; }
+.vr-lead, .vr-main { display: inline-block; }
+.vr-lead { font-style: italic; color: #b0832a; }
+.vr-main { color: #6b1410; }
+.vr-copy { margin: 0; font-size: var(--text-body-lg); line-height: 1.65; color: var(--muted-foreground); }
+.vr-media { margin: 0; width: 100%; aspect-ratio: 4 / 3; overflow: hidden; }
+.vr-media img { width: 100%; height: 100%; object-fit: cover; object-position: 28% 50%; display: block; }
+.vr-notes { list-style: none; width: var(--container); margin: 0 auto; padding: 1rem 0 1.5rem; display: grid; gap: 0.35rem; font-size: 0.75rem; line-height: 1.5; color: var(--muted-foreground); }
+@media (min-width: 700px) { .vr-media { aspect-ratio: 3600 / 1889; max-height: 100svh; } .vr-media img { object-position: 50% 60%; } }
+@media (min-width: 900px) { .vr-head { grid-template-columns: 1fr minmax(0, 34rem); gap: 3rem; } }
 
 /* Floor plan viewer */
 .pv { width: 100vw; height: 100dvh; max-width: 100vw; max-height: 100dvh; margin: 0; padding: 0; border: 0; background: #fdf8f1; color: var(--foreground); }

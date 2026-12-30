@@ -59,14 +59,19 @@ export const MISSION_VISION = {
   ],
 };
 
+// Heading, copy, notes and picture are the client's brochure page 29, "Verandah is an Emotion".
 export const VERANDA = {
   label: `Veranda`,
-  title: `A Veranda with every home`,
-  text: `Every apartment at The Legacey includes a private Veranda: an open extension of the living space, made for fresh air, natural light and everyday time outdoors.`,
-  points: [`Fresh air`, `Natural light`, `Outdoor living`],
-  // TODO: Replace with official Veranda project render (this one is a balcony crop from the client's render Image_17)
-  imageSrc: `/images/lg-veranda-1600.webp`,
-  imageAlt: `Private balconies on a tower at The Legacey`,
+  titleLead: `Verandah is`,
+  titleMain: `an Emotion`,
+  text: `At The Legacey, our verandahs blend indoor comfort with outdoor charm, reducing the need for artificial lighting and cooling. They act as thermal buffers, shielding your home from extreme temperatures, and are designed for easy maintenance.`,
+  notes: [
+    `All interior work and false ceiling designs are shown for illustrative purposes only.`,
+    `The availability and size of verandahs vary between flats. The final availability of verandahs is indicated on the floor plans.`,
+  ],
+  imageSrc: `/images/lg-verandah-entrance-1600.webp`,
+  srcSet: `/images/lg-verandah-entrance-800.webp 800w, /images/lg-verandah-entrance-1600.webp 1600w, /images/lg-verandah-entrance-2400.webp 2400w`,
+  imageAlt: `An entrance verandah at The Legacey with seating and planters beside the lifts`,
 };
 
 export const SERVICES = {
@@ -80,24 +85,24 @@ export const SERVICES = {
       title: `2 BHK residences`,
       description: `1,295 — 1,460 sft. Easy everyday living with efficient kitchens.`,
       href: `/residences?type=2-bhk`,
-      imageSrc: `/images/lg-cta-1600.webp`,
-      imageAlt: `A tower at The Legacey seen from the landscaped walk`,
+      imageSrc: `/images/lg-bedroom-teal-1600.webp`,
+      imageAlt: `A bedroom at The Legacey with a glass-front wardrobe`,
     },
     {
       tag: `2.5 BHK`,
       title: `2.5 BHK residences`,
       description: `1,445 sft. A dedicated study for work or play.`,
       href: `/residences?type=2-5-bhk`,
-      imageSrc: `/images/lg-towers-pergola-1600.webp`,
-      imageAlt: `The Legacey towers above the pergola garden`,
+      imageSrc: `/images/lg-living-room-1600.webp`,
+      imageAlt: `A living room at The Legacey`,
     },
     {
       tag: `3 BHK`,
       title: `3 BHK residences`,
       description: `1,495 — 2,215 sft. Three bedrooms, with a sit-out or balcony.`,
       href: `/residences?type=3-bhk`,
-      imageSrc: `/images/lg-towers-evening-1600.webp`,
-      imageAlt: `The Legacey towers lit up in the evening`,
+      imageSrc: `/images/lg-bedroom-tan-1600.webp`,
+      imageAlt: `A wide bedroom at The Legacey looking out over the city`,
     },
   ],
 };
@@ -145,7 +150,7 @@ export const AMENITIES = {
       name: `Club Houses`,
       href: `/#amenities`,
       location: `1 Lakh+ sft`,
-      imageSrc: `/images/lg-clubhouse-1600.webp`,
+      imageSrc: `/images/lg-clubhouse-lifestyle-1600.webp`,
       badge: `2 clubhouses`,
       period: `1 Lakh+ sft`,
       description: `Banquet halls, a study & library, BBQ terrace and a supermarket — across two clubhouses.`,
@@ -160,7 +165,7 @@ export const AMENITIES = {
       name: `Sports & Pool`,
       href: `/#amenities`,
       location: `Pools & courts`,
-      imageSrc: `/images/lg-pool-1600.webp`,
+      imageSrc: `/images/lg-outdoor-courts-1600.webp`,
       badge: `Sports`,
       period: `Pools & courts`,
       description: `Swimming and kids' pools, badminton, cricket nets and indoor games.`,
@@ -175,7 +180,7 @@ export const AMENITIES = {
       name: `Fitness & Spa`,
       href: `/#amenities`,
       location: `Wellness`,
-      imageSrc: `/images/lg-spa-1600.webp`,
+      imageSrc: `/images/lg-yoga-hall-1600.webp`,
       badge: `Wellness`,
       period: `Fitness & spa`,
       description: `A fitness centre, yoga pavilion, spa and lounges for everyday wellbeing.`,
@@ -190,7 +195,7 @@ export const AMENITIES = {
       name: `High-Rise Views`,
       href: `/#amenities`,
       location: `G+24`,
-      imageSrc: `/images/lg-towers-1600.webp`,
+      imageSrc: `/images/lg-amenity-aerial-1600.webp`,
       badge: `G+24`,
       period: `Open views`,
       description: `Upper-floor homes with open, unobstructed views over green surroundings.`,
@@ -234,6 +239,16 @@ export const PROMISE_GALLERY = {
       imageAlt: `Towers around the landscaped courts`,
     },
     {
+      title: `Pergola garden`,
+      imageSrc: `/images/lg-towers-pergola-1600.webp`,
+      imageAlt: `The Legacey towers above the pergola garden`,
+    },
+    {
+      title: `Towers at dusk`,
+      imageSrc: `/images/lg-towers-evening-1600.webp`,
+      imageAlt: `The Legacey towers lit up in the evening`,
+    },
+    {
       title: `Landscaped walk`,
       imageSrc: `/images/lg-landscape-1600.webp`,
       imageAlt: `A landscaped path between the towers`,
@@ -267,6 +282,66 @@ export const PROMISE_GALLERY = {
       title: `Poolside`,
       imageSrc: `/images/lg-pool-deck-1600.webp`,
       imageAlt: `The clubhouse pool deck with loungers`,
+    },
+    {
+      title: `Clubhouse pool`,
+      imageSrc: `/images/lg-pool-1600.webp`,
+      imageAlt: `The second clubhouse and its swimming pool at The Legacey`,
+    },
+    {
+      title: `Clubhouse lawn`,
+      imageSrc: `/images/lg-spa-1600.webp`,
+      imageAlt: `Seating on the lawn beside the second clubhouse`,
+    },
+    {
+      title: `Clubhouse lobby`,
+      imageSrc: `/images/lg-int-lobby-1600.webp`,
+      imageAlt: `The double-height clubhouse lobby`,
+    },
+    {
+      title: `Dining`,
+      imageSrc: `/images/lg-int-dining-1600.webp`,
+      imageAlt: `The restaurant and seating area in the clubhouse`,
+    },
+    {
+      title: `Banquet hall`,
+      imageSrc: `/images/lg-int-banquet-1600.webp`,
+      imageAlt: `The banquet hall laid for an event`,
+    },
+    {
+      title: `Kids' room`,
+      imageSrc: `/images/lg-int-kids-1600.webp`,
+      imageAlt: `The children's creche and play room`,
+    },
+    {
+      title: `Terrace lounge`,
+      imageSrc: `/images/lg-int-terrace-1600.webp`,
+      imageAlt: `The open-air terrace lounge`,
+    },
+    {
+      title: `Open-air screen`,
+      imageSrc: `/images/lg-int-screen-1600.webp`,
+      imageAlt: `The outdoor screening area in the evening`,
+    },
+    {
+      title: `Living room`,
+      imageSrc: `/images/lg-int-living-1600.webp`,
+      imageAlt: `A living room in a residence`,
+    },
+    {
+      title: `Bedroom`,
+      imageSrc: `/images/lg-int-bedroom-1600.webp`,
+      imageAlt: `A bedroom in a residence`,
+    },
+    {
+      title: `Kitchen`,
+      imageSrc: `/images/lg-int-kitchen-1600.webp`,
+      imageAlt: `A kitchen in a residence`,
+    },
+    {
+      title: `Washroom`,
+      imageSrc: `/images/lg-int-washroom-1600.webp`,
+      imageAlt: `A Jack and Jill washroom in a residence`,
     },
     {
       title: `Site view`,

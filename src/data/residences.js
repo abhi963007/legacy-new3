@@ -27,9 +27,9 @@ export const RESIDENCES = [
     ],
     "image": "/plans/unit-1295.webp",
     "gallery": [
-      "/images/lg-spa-1600.webp",
-      "/images/lg-courtyard-1600.webp",
-      "/images/lg-clubhouse-1600.webp"
+      "/images/lg-int-living-1600.webp",
+      "/images/lg-int-kitchen-1600.webp",
+      "/images/lg-int-bedroom-1600.webp"
     ],
     "plans": [
       {
@@ -69,9 +69,9 @@ export const RESIDENCES = [
     ],
     "image": "/plans/unit-1330.webp",
     "gallery": [
-      "/images/lg-spa-1600.webp",
-      "/images/lg-courtyard-1600.webp",
-      "/images/lg-clubhouse-1600.webp"
+      "/images/lg-int-living-1600.webp",
+      "/images/lg-int-kitchen-1600.webp",
+      "/images/lg-int-bedroom-1600.webp"
     ],
     "plans": [
       {
@@ -111,9 +111,9 @@ export const RESIDENCES = [
     ],
     "image": "/plans/unit-1445.webp",
     "gallery": [
-      "/images/lg-spa-1600.webp",
-      "/images/lg-courtyard-1600.webp",
-      "/images/lg-clubhouse-1600.webp"
+      "/images/lg-int-living-1600.webp",
+      "/images/lg-int-kitchen-1600.webp",
+      "/images/lg-int-bedroom-1600.webp"
     ],
     "plans": [
       {
@@ -161,9 +161,9 @@ export const RESIDENCES = [
     ],
     "image": "/plans/unit-1460.webp",
     "gallery": [
-      "/images/lg-spa-1600.webp",
-      "/images/lg-courtyard-1600.webp",
-      "/images/lg-clubhouse-1600.webp"
+      "/images/lg-int-living-1600.webp",
+      "/images/lg-int-kitchen-1600.webp",
+      "/images/lg-int-bedroom-1600.webp"
     ],
     "plans": [
       {
@@ -203,9 +203,9 @@ export const RESIDENCES = [
     ],
     "image": "/plans/unit-1495.webp",
     "gallery": [
-      "/images/lg-spa-1600.webp",
-      "/images/lg-courtyard-1600.webp",
-      "/images/lg-clubhouse-1600.webp"
+      "/images/lg-int-living-1600.webp",
+      "/images/lg-int-kitchen-1600.webp",
+      "/images/lg-int-bedroom-1600.webp"
     ],
     "plans": [
       {
@@ -245,9 +245,9 @@ export const RESIDENCES = [
     ],
     "image": "/plans/unit-1520.webp",
     "gallery": [
-      "/images/lg-spa-1600.webp",
-      "/images/lg-courtyard-1600.webp",
-      "/images/lg-clubhouse-1600.webp"
+      "/images/lg-int-living-1600.webp",
+      "/images/lg-int-kitchen-1600.webp",
+      "/images/lg-int-bedroom-1600.webp"
     ],
     "plans": [
       {
@@ -299,9 +299,9 @@ export const RESIDENCES = [
     ],
     "image": "/plans/unit-1605.webp",
     "gallery": [
-      "/images/lg-spa-1600.webp",
-      "/images/lg-courtyard-1600.webp",
-      "/images/lg-clubhouse-1600.webp"
+      "/images/lg-int-living-1600.webp",
+      "/images/lg-int-kitchen-1600.webp",
+      "/images/lg-int-bedroom-1600.webp"
     ],
     "plans": [
       {
@@ -341,9 +341,9 @@ export const RESIDENCES = [
     ],
     "image": "/plans/unit-1615.webp",
     "gallery": [
-      "/images/lg-spa-1600.webp",
-      "/images/lg-courtyard-1600.webp",
-      "/images/lg-clubhouse-1600.webp"
+      "/images/lg-int-living-1600.webp",
+      "/images/lg-int-kitchen-1600.webp",
+      "/images/lg-int-bedroom-1600.webp"
     ],
     "plans": [
       {
@@ -383,9 +383,9 @@ export const RESIDENCES = [
     ],
     "image": "/plans/unit-1720.webp",
     "gallery": [
-      "/images/lg-spa-1600.webp",
-      "/images/lg-courtyard-1600.webp",
-      "/images/lg-clubhouse-1600.webp"
+      "/images/lg-int-living-1600.webp",
+      "/images/lg-int-kitchen-1600.webp",
+      "/images/lg-int-bedroom-1600.webp"
     ],
     "plans": [
       {
@@ -429,9 +429,9 @@ export const RESIDENCES = [
     ],
     "image": "/plans/unit-1755.webp",
     "gallery": [
-      "/images/lg-spa-1600.webp",
-      "/images/lg-courtyard-1600.webp",
-      "/images/lg-clubhouse-1600.webp"
+      "/images/lg-int-living-1600.webp",
+      "/images/lg-int-kitchen-1600.webp",
+      "/images/lg-int-bedroom-1600.webp"
     ],
     "plans": [
       {
@@ -471,9 +471,9 @@ export const RESIDENCES = [
     ],
     "image": "/plans/unit-1780.webp",
     "gallery": [
-      "/images/lg-spa-1600.webp",
-      "/images/lg-courtyard-1600.webp",
-      "/images/lg-clubhouse-1600.webp"
+      "/images/lg-int-living-1600.webp",
+      "/images/lg-int-kitchen-1600.webp",
+      "/images/lg-int-bedroom-1600.webp"
     ],
     "plans": [
       {
@@ -517,9 +517,9 @@ export const RESIDENCES = [
     ],
     "image": "/plans/unit-1825.webp",
     "gallery": [
-      "/images/lg-spa-1600.webp",
-      "/images/lg-courtyard-1600.webp",
-      "/images/lg-clubhouse-1600.webp"
+      "/images/lg-int-living-1600.webp",
+      "/images/lg-int-kitchen-1600.webp",
+      "/images/lg-int-bedroom-1600.webp"
     ],
     "plans": [
       {
@@ -563,9 +563,9 @@ export const RESIDENCES = [
     ],
     "image": "/plans/unit-1830.webp",
     "gallery": [
-      "/images/lg-spa-1600.webp",
-      "/images/lg-courtyard-1600.webp",
-      "/images/lg-clubhouse-1600.webp"
+      "/images/lg-int-living-1600.webp",
+      "/images/lg-int-kitchen-1600.webp",
+      "/images/lg-int-bedroom-1600.webp"
     ],
     "plans": [
       {
@@ -609,9 +609,9 @@ export const RESIDENCES = [
     ],
     "image": "/plans/unit-1940.webp",
     "gallery": [
-      "/images/lg-spa-1600.webp",
-      "/images/lg-courtyard-1600.webp",
-      "/images/lg-clubhouse-1600.webp"
+      "/images/lg-int-living-1600.webp",
+      "/images/lg-int-kitchen-1600.webp",
+      "/images/lg-int-bedroom-1600.webp"
     ],
     "plans": [
       {
@@ -651,9 +651,9 @@ export const RESIDENCES = [
     ],
     "image": "/plans/unit-1955.webp",
     "gallery": [
-      "/images/lg-spa-1600.webp",
-      "/images/lg-courtyard-1600.webp",
-      "/images/lg-clubhouse-1600.webp"
+      "/images/lg-int-living-1600.webp",
+      "/images/lg-int-kitchen-1600.webp",
+      "/images/lg-int-bedroom-1600.webp"
     ],
     "plans": [
       {
@@ -693,9 +693,9 @@ export const RESIDENCES = [
     ],
     "image": "/plans/unit-2035.webp",
     "gallery": [
-      "/images/lg-spa-1600.webp",
-      "/images/lg-courtyard-1600.webp",
-      "/images/lg-clubhouse-1600.webp"
+      "/images/lg-int-living-1600.webp",
+      "/images/lg-int-kitchen-1600.webp",
+      "/images/lg-int-bedroom-1600.webp"
     ],
     "plans": [
       {
@@ -743,9 +743,9 @@ export const RESIDENCES = [
     ],
     "image": "/plans/unit-2050.webp",
     "gallery": [
-      "/images/lg-spa-1600.webp",
-      "/images/lg-courtyard-1600.webp",
-      "/images/lg-clubhouse-1600.webp"
+      "/images/lg-int-living-1600.webp",
+      "/images/lg-int-kitchen-1600.webp",
+      "/images/lg-int-bedroom-1600.webp"
     ],
     "plans": [
       {
@@ -797,9 +797,9 @@ export const RESIDENCES = [
     ],
     "image": "/plans/unit-2105.webp",
     "gallery": [
-      "/images/lg-spa-1600.webp",
-      "/images/lg-courtyard-1600.webp",
-      "/images/lg-clubhouse-1600.webp"
+      "/images/lg-int-living-1600.webp",
+      "/images/lg-int-kitchen-1600.webp",
+      "/images/lg-int-bedroom-1600.webp"
     ],
     "plans": [
       {
@@ -851,9 +851,9 @@ export const RESIDENCES = [
     ],
     "image": "/plans/unit-2215.webp",
     "gallery": [
-      "/images/lg-spa-1600.webp",
-      "/images/lg-courtyard-1600.webp",
-      "/images/lg-clubhouse-1600.webp"
+      "/images/lg-int-living-1600.webp",
+      "/images/lg-int-kitchen-1600.webp",
+      "/images/lg-int-bedroom-1600.webp"
     ],
     "plans": [
       {
