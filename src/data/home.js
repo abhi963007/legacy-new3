@@ -9,7 +9,7 @@ export const HERO = {
   labelRight: `Hyderabad`,
   // Running BHK line hidden at the client's request. To restore: [`2 BHK`, `2.5 BHK`, `3 BHK`]
   marquee: [],
-  imageSrc: `/images/lg-towers-1600.webp`,
+  imageSrc: `/videos/walk/hero-towers.mp4`,
   imageAlt: `The Legacey: all 12 G+24 towers and the clubhouse in full view`,
   cta: {
     text: `Enquire now`,
@@ -266,17 +266,17 @@ export const PROMISE_GALLERY = {
     },
     {
       title: `Basketball court`,
-      imageSrc: `/images/lg-basketball-1600.webp`,
+      imageSrc: `/videos/walk/amenity-basketball.mp4`,
       imageAlt: `The basketball court below the towers`,
     },
     {
       title: `Sports courts`,
-      imageSrc: `/images/lg-courts-1600.webp`,
+      imageSrc: `/videos/walk/amenity-badminton.mp4`,
       imageAlt: `Tennis and multi-sport courts beside a tower`,
     },
     {
       title: `Poolside`,
-      imageSrc: `/images/lg-pool-deck-1600.webp`,
+      imageSrc: `/videos/walk/amenity-pool.mp4`,
       imageAlt: `The clubhouse pool deck with loungers`,
     },
     {
